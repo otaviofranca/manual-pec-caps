@@ -123,6 +123,7 @@
       const m = estado.modulos[ult.m]; const s = (m.secoes || []).find((x) => x.id === ult.s);
       if (s) cont = `<a class="continuar" href="#/m/${m.id}/${s.id}"><small>Continuar de onde parei</small><b>${esc(s.titulo)}</b><small>${esc(m.titulo)}</small></a>`;
     }
+    if (estado.novidades && ler('novidadesVistas', null) === null) gravar('novidadesVistas', String(estado.novidades.versao_conteudo));
     const novo = estado.novidades && ler('novidadesVistas', '') !== String(estado.novidades.versao_conteudo);
     app.innerHTML = `
       <h1>Olá! O que você quer fazer no PEC?</h1>
@@ -192,8 +193,10 @@
       <a href="#/instalar">Como instalar o app<small>Android e iPhone</small></a>
       <a href="#/progresso">Meu progresso<small>Passos vistos e como recomeçar</small></a>
       <a href="#/sobre">Sobre o manual<small>Versão, fontes e cuidados</small></a>
+      <a href="#/mais" data-recomecar>Baixar o manual de novo<small>Use se algo parecer desatualizado ou travado</small></a>
       <a href="#/ferramentas/pinos">Ferramenta para quem edita<small>Achar a posição dos números nas imagens</small></a></div>`;
   }
+  app.addEventListener('click', (e) => { if (e.target.closest('[data-recomecar]')) { e.preventDefault(); if (navigator.onLine) estado.recomecarApp ? estado.recomecarApp() : location.reload(); else alert('Conecte-se à internet para baixar o manual de novo.'); } });
   function telaNovidades() {
     const n = estado.novidades || { itens: [] };
     app.innerHTML = `<h1>Novidades</h1>${(n.itens || []).map((i) => `<div class="nov"><small>${esc(i.data)}</small><h3 style="margin:2px 0">${esc(i.titulo)}</h3>${md(i.texto)}</div>`).join('') || '<p class="vazio">Sem novidades.</p>'}`;
@@ -306,9 +309,32 @@
   window.addEventListener('online', online); window.addEventListener('offline', online);
 
   // ---------- atualização (o app pergunta antes) ----------
-  function mostrarAviso(reg) {
+  const versaoDe = (sw) => new Promise((ok) => {
+    if (!sw) return ok(null);
+    const canal = new MessageChannel(); const t = setTimeout(() => ok(null), 1500);
+    canal.port1.onmessage = (e) => { clearTimeout(t); ok(e.data && e.data.versao); };
+    try { sw.postMessage('VERSAO', [canal.port2]); } catch (err) { clearTimeout(t); ok(null); }
+  });
+  async function recomecarApp() {
+    // último recurso: apaga o app salvo no aparelho e baixa tudo de novo
+    try { const r = await navigator.serviceWorker.getRegistration(); if (r) await r.unregister(); } catch (e) { /* segue */ }
+    try { for (const k of await caches.keys()) if (k.startsWith('manual-pec-')) await caches.delete(k); } catch (e) { /* segue */ }
+    location.reload();
+  }
+  estado.recomecarApp = recomecarApp;
+  async function talvezAvisar(reg) {
+    const esperando = reg.waiting; if (!esperando) return;
+    const [nova, atual] = await Promise.all([versaoDe(esperando), versaoDe(navigator.serviceWorker.controller)]);
+    if (nova && atual && nova === atual) { esperando.postMessage('ATUALIZAR'); return; } // mesma versão: troca em silêncio
     const aviso = $('#avisoAtualizar'); aviso.hidden = false;
-    $('#btnAtualizar').onclick = () => { estado.pediuAtualizar = true; $('#btnAtualizar').textContent = 'Atualizando…'; if (reg.waiting) reg.waiting.postMessage('ATUALIZAR'); };
+    esperando.addEventListener('statechange', () => { if (esperando.state === 'redundant') aviso.hidden = true; });
+    $('#btnAtualizar').textContent = 'Atualizar';
+    $('#btnAtualizar').onclick = () => {
+      estado.pediuAtualizar = true; $('#btnAtualizar').textContent = 'Atualizando…';
+      if (reg.waiting) reg.waiting.postMessage('ATUALIZAR');
+      // se em 4 s o app não recarregou, recomeça do zero (garante que o botão sempre funciona)
+      setTimeout(() => recomecarApp(), 4000);
+    };
     $('#btnDepois').onclick = () => { aviso.hidden = true; };
   }
   async function registrarSW() {
@@ -316,10 +342,10 @@
     // só pergunta se o app já estava instalado antes (na primeira visita não há o que atualizar)
     const jaTinha = !!navigator.serviceWorker.controller;
     const reg = await navigator.serviceWorker.register('sw.js');
-    if (reg.waiting && jaTinha) mostrarAviso(reg);
+    if (jaTinha) talvezAvisar(reg);
     reg.addEventListener('updatefound', () => {
       const novo = reg.installing;
-      novo && novo.addEventListener('statechange', () => { if (novo.state === 'installed' && jaTinha && reg.waiting) mostrarAviso(reg); });
+      novo && novo.addEventListener('statechange', () => { if (novo.state === 'installed' && jaTinha) talvezAvisar(reg); });
     });
     let recarregou = false;
     // recarrega só quando a pessoa tocou em Atualizar (na primeira instalação não recarrega)

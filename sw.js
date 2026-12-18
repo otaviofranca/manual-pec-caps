@@ -1,6 +1,6 @@
 /* Service worker do Manual PEC · CAPS AD.
    Este arquivo é gerado por ferramentas/build.py a partir de sw.template.js. Não edite sw.js à mão. */
-const VERSAO = '2026.12.18-45bad91';
+const VERSAO = '2026.12.18-005d611';
 const CACHE = 'manual-pec-' + VERSAO;
 
 self.addEventListener('install', (e) => {
@@ -26,7 +26,10 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('message', (e) => {
   if (e.data === 'ATUALIZAR') self.skipWaiting();
-  if (e.data === 'VERSAO' && e.source) e.source.postMessage({ versao: VERSAO });
+  if (e.data === 'VERSAO') {
+    if (e.ports && e.ports[0]) e.ports[0].postMessage({ versao: VERSAO });
+    else if (e.source) e.source.postMessage({ versao: VERSAO });
+  }
 });
 
 self.addEventListener('fetch', (e) => {

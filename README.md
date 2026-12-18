@@ -78,6 +78,14 @@ ferramentas/build.py            prepara a versão (roda no GitHub Actions)
 .github/workflows/publicar.yml  publica no GitHub Pages
 ```
 
-## 5. Cuidados
+## 5. Se algo der errado
+- **O aviso “Nova versão” aparece e o botão não faz nada:** feche todas as abas e janelas do app e abra de novo.
+  A partir desta versão, se a troca não acontecer em 4 segundos, o app baixa o manual de novo sozinho.
+  Também dá para usar **Mais › Baixar o manual de novo**.
+- **A versão nova não chega aos aparelhos:** confira em **Settings › Pages** se a fonte é **GitHub Actions**
+  (não “Deploy from a branch”) e se o fluxo **Publicar o manual** está verde na aba **Actions**.
+  Sem ele, o `sw.js` não muda e os aparelhos não percebem a atualização.
+
+## 6. Cuidados
 - Não coloque dados de pacientes reais no manual. Cubra CPF, CNS e nomes nos prints.
 - O repositório e o app são públicos (link aberto).

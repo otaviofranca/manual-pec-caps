@@ -26,7 +26,10 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('message', (e) => {
   if (e.data === 'ATUALIZAR') self.skipWaiting();
-  if (e.data === 'VERSAO' && e.source) e.source.postMessage({ versao: VERSAO });
+  if (e.data === 'VERSAO') {
+    if (e.ports && e.ports[0]) e.ports[0].postMessage({ versao: VERSAO });
+    else if (e.source) e.source.postMessage({ versao: VERSAO });
+  }
 });
 
 self.addEventListener('fetch', (e) => {
