@@ -1,0 +1,101 @@
+{
+  "id": "comece-por-aqui",
+  "ordem": 0,
+  "numero": "",
+  "titulo": "Comece por aqui",
+  "subtitulo": "Como ler o manual e como o PEC organiza o trabalho.",
+  "secoes": [
+    {
+      "id": "como",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Como funcionam as imagens",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "As telas são do PEC e-SUS APS de Teresina, com cadastros de teste."
+        },
+        {
+          "tipo": "cartoes",
+          "itens": [
+            {
+              "numero": "1",
+              "titulo": "Número na imagem",
+              "texto": "Cada número aponta um campo ou botão. A explicação tem o mesmo número."
+            },
+            {
+              "numero": "2",
+              "titulo": "Contorno amarelo",
+              "texto": "Mostra o botão mais importante da imagem."
+            },
+            {
+              "numero": "3",
+              "titulo": "Caixas coloridas",
+              "texto": "**Faça**, **Atenção**, **Exemplo** e **A combinar**: o que ainda depende da coordenação."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fluxo",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Como o trabalho flui no PEC",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "O caminho de cada pessoa, do agendamento ao registro."
+        },
+        {
+          "tipo": "fluxo",
+          "etapas": [
+            {
+              "titulo": "Agenda",
+              "texto": "marca o horário"
+            },
+            {
+              "titulo": "Lista de atendimentos",
+              "texto": "quem chegou hoje"
+            },
+            {
+              "titulo": "Atendimento individual",
+              "texto": "SOAP e Finalizar"
+            },
+            {
+              "titulo": "Atividade coletiva",
+              "texto": "quando for grupo"
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "Grupo: registre em dois lugares",
+          "corpo": "Cada atendimento em grupo é registrado na **Atividade coletiva** e no **SOAP individual** de cada participante."
+        }
+      ]
+    },
+    {
+      "id": "perfis",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Telas diferentes para perfis diferentes",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "O PEC mostra menus e funções de acordo com o perfil de cada profissional."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Atenção",
+          "corpo": "As telas deste manual foram tiradas com o perfil de **médico**. Se um botão, aba ou menu não aparecer para você, é provável que o seu perfil não tenha essa função. Nesse caso, fale com a coordenação.\n\nAs **novas versões do manual vão contemplar todos os perfis dos profissionais do CAPS**."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+{
+  "id": "adaptacoes",
+  "ordem": 4,
+  "numero": "4",
+  "titulo": "Adaptações do PEC para o CAPS",
+  "subtitulo": "Como usar campos do PEC para o que o CAPS precisa registrar.",
+  "secoes": [
+    {
+      "id": "porque",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Por que adaptar?",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "O PEC foi feito para toda a atenção básica. Algumas informações do CAPS não têm um lugar próprio nele."
+        },
+        {
+          "tipo": "cartoes",
+          "itens": [
+            {
+              "numero": "1",
+              "titulo": "Usamos o que existe",
+              "texto": "Escolhemos campos do PEC que servem para guardar essa informação."
+            },
+            {
+              "numero": "2",
+              "titulo": "Todos fazem igual",
+              "texto": "Se cada um escreve de um jeito, a informação se perde. Siga o modelo deste guia."
+            },
+            {
+              "numero": "3",
+              "titulo": "A Folha de rosto mostra",
+              "texto": "Qualquer profissional da rede que for atender a pessoa vê essas informações logo ao abrir o prontuário."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a0",
+      "tipo": "passo",
+      "numero": "A",
+      "rotulo": "Para entender",
+      "titulo": "A Folha de rosto: a vitrine do prontuário",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "A **Folha de rosto** é a primeira aba do prontuário da pessoa. Dois quadros dela recebem as nossas adaptações: **Lembretes** e **Lista de problemas/condições**."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/adaptacoes_folha_antes.webp",
+          "alt": "Folha de rosto do PEC antes das adaptações, com o quadro Lembretes e a Lista de problemas/condições sem resultado registrado.",
+          "legenda": "Figura A. Folha de rosto. Os dois quadros que vamos preencher estão dentro dos contornos amarelos.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 78.0,
+              "y": 75.5
+            },
+            {
+              "n": 2,
+              "x": 97.2,
+              "y": 31.6
+            }
+          ],
+          "destaques": [
+            {
+              "x": 53.6,
+              "y": 71.9,
+              "l": 20.8,
+              "a": 7.3
+            },
+            {
+              "x": 76.1,
+              "y": 31.2,
+              "l": 20.9,
+              "a": 7.2
+            }
+          ],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Lembretes.** Recados para os profissionais. Vamos usar para o **técnico de referência** (Adaptação 1)."
+            },
+            {
+              "n": 2,
+              "texto": "**Lista de problemas/condições.** Aqui está vazia: “Nenhum resultado registrado”. Vamos usar para o **problema ou condição** que a pessoa tem e que é acompanhado pelo CAPS (Adaptação 2)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "tipo": "passo",
+      "numero": "1",
+      "rotulo": "Adaptação 1",
+      "titulo": "Técnico de referência: escreva no Lembrete",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "O PEC não tem um campo para o **técnico de referência**. Por isso, escrevemos essa informação no **Lembrete**. Assim, qualquer profissional da rede que atender a pessoa vê logo na Folha de rosto quem é o técnico dela no CAPS."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "faca",
+          "titulo": "Onde fica",
+          "corpo": "- Abra o **Atendimento individual** da pessoa (veja o guia do Atendimento individual).\n- Clique na aba **SOAP**.\n- Na coluna da esquerda, clique em **Lembretes**.\n- Abre uma janela chamada **Lembretes**. É nela que você escreve."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/adaptacoes_lembrete_modal.webp",
+          "alt": "Janela Lembretes do PEC, com o aviso azul, a escolha Público ou Privado, a caixa de texto com a informação do técnico de referência, o contador de caracteres e os botões Cancelar e Salvar.",
+          "legenda": "Figura 1. Janela Lembretes, preenchida com o técnico de referência. O botão Lembretes da tela de trás está dentro do contorno amarelo.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 2.4,
+              "y": 83.5
+            },
+            {
+              "n": 2,
+              "x": 56.1,
+              "y": 28.7
+            },
+            {
+              "n": 3,
+              "x": 37.6,
+              "y": 36.7
+            },
+            {
+              "n": 4,
+              "x": 43.2,
+              "y": 43.5
+            },
+            {
+              "n": 5,
+              "x": 60.6,
+              "y": 61.7
+            },
+            {
+              "n": 6,
+              "x": 70.4,
+              "y": 68.8
+            },
+            {
+              "n": 7,
+              "x": 67.6,
+              "y": 75.8
+            },
+            {
+              "n": 8,
+              "x": 64.1,
+              "y": 86.1
+            }
+          ],
+          "destaques": [
+            {
+              "x": 7.2,
+              "y": 79.8,
+              "l": 11.0,
+              "a": 7.4
+            }
+          ],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Botão Lembretes.** Fica na coluna da esquerda da aba SOAP. Clique nele para abrir a janela."
+            },
+            {
+              "n": 2,
+              "texto": "**Aviso azul.** Diz que os lembretes são informações para os profissionais de saúde."
+            },
+            {
+              "n": 3,
+              "texto": "**Visibilidade \\*.** Campo obrigatório."
+            },
+            {
+              "n": 4,
+              "texto": "**Público ou Privado.** Escolha **Público**, para que os outros profissionais vejam o lembrete."
+            },
+            {
+              "n": 5,
+              "texto": "**Caixa de texto.** Escreva a informação do técnico de referência, como no modelo abaixo. A primeira linha pode ficar em negrito."
+            },
+            {
+              "n": 6,
+              "texto": "**Contador de caracteres.** O lembrete pode ter até 500 caracteres. Aqui aparece 92/500."
+            },
+            {
+              "n": 7,
+              "texto": "**Cancelar e Salvar.** Clique em **Salvar** para guardar o lembrete."
+            },
+            {
+              "n": 8,
+              "texto": "**Filtros da lista.** Mais embaixo, a janela lista os lembretes já criados. “Ver somente os lembretes criados por mim” mostra só os seus. “Mostrar lembretes inativos” mostra também os que não valem mais."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "Modelo de texto",
+          "corpo": "**Paciente em acompanhamento no CAPS AD [nome da unidade].**  \nTécnico de referência: [nome], [profissão].  \nPTS: [resumo do que foi pactuado com o usuário].\n\n**Exemplo:** **Paciente em acompanhamento no CAPS AD Sul.** Técnico de referência: Maria Souza, psicóloga. PTS: grupo de prevenção de recaída às terças, atendimento com psicologia a cada 15 dias, redução do uso de álcool."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Lembrete: técnico de referência e PTS",
+          "corpo": "No Lembrete, adicione também **o que foi pactuado no PTS do usuário, de forma resumida**. O lembrete tem até 500 caracteres. Quando o PTS mudar, atualize o lembrete."
+        },
+        {
+          "tipo": "texto",
+          "corpo": "### Onde a informação aparece"
+        },
+        {
+          "tipo": "texto",
+          "corpo": "Depois de salvar, o lembrete aparece na **Folha de rosto**, no quadro **Lembretes**. É ali que o profissional da rede vai ler."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/adaptacoes_folha_depois.webp",
+          "alt": "Folha de rosto com o quadro Lembretes mostrando o texto do técnico de referência.",
+          "legenda": "Figura 2. Folha de rosto depois do lembrete. O quadro Lembretes está dentro do contorno amarelo.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 78.0,
+              "y": 84.4
+            }
+          ],
+          "destaques": [
+            {
+              "x": 53.5,
+              "y": 72.9,
+              "l": 20.7,
+              "a": 23.7
+            }
+          ],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Quadro Lembretes.** Mostra o texto que você escreveu, com a data e o profissional que escreveu."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Cuidado",
+          "corpo": "- Escolha sempre **Público**.\n- Escreva sempre no mesmo modelo, para a equipe achar rápido.\n- Se o técnico de referência mudar, atualize o lembrete."
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "tipo": "passo",
+      "numero": "2",
+      "rotulo": "Adaptação 2",
+      "titulo": "Problema ou condição: marque a chave na Avaliação",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "A informação sobre o **problema ou condição** da pessoa, como a dependência de álcool, também vai para a **Folha de rosto**. Assim a rede de saúde sabe que a pessoa tem esse problema e que é **acompanhada pelo CAPS**."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "faca",
+          "titulo": "Onde fica",
+          "corpo": "- No **Atendimento individual**, aba **SOAP**, no bloco **Avaliação** (a letra A).\n- Escolha o problema (CIAP 2 e CID 10).\n- **Ligue a chave “Incluir na lista de problemas/condições”.**\n- Clique em **Adicionar**."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/adaptacoes_avaliacao_chave.webp",
+          "alt": "Bloco Avaliação com CIAP 2 e CID 10 escolhidos, chave Incluir na lista de problemas/condições desligada e botão Adicionar.",
+          "legenda": "Figura 3. Bloco Avaliação. A chave está dentro do contorno amarelo (número 1).",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 35.1,
+              "y": 64.0
+            },
+            {
+              "n": 2,
+              "x": 84.5,
+              "y": 64.0
+            }
+          ],
+          "destaques": [
+            {
+              "x": 2.1,
+              "y": 60.7,
+              "l": 31.4,
+              "a": 8.2
+            }
+          ],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Chave “Incluir na lista de problemas/condições”.** Quando **ligada**, o problema ou a condição crônica passa a aparecer na Folha de rosto. Neste print ela está desligada. Para a adaptação funcionar, **ligue** antes de clicar em Adicionar."
+            },
+            {
+              "n": 2,
+              "texto": "**Adicionar.** Coloca o problema na tabela de baixo."
+            }
+          ]
+        },
+        {
+          "tipo": "texto",
+          "corpo": "### Onde a informação aparece"
+        },
+        {
+          "tipo": "texto",
+          "corpo": "Na **Folha de rosto**, no quadro **Lista de problemas/condições**. Antes, o quadro mostra “Nenhum resultado registrado” (Figura A). Depois, o problema aparece na lista, com a situação (a bolinha vermelha “A” quer dizer **Ativo**)."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/adaptacoes_folha_depois.webp",
+          "alt": "Folha de rosto com a Lista de problemas/condições mostrando um problema na situação Ativo.",
+          "legenda": "Figura 4. Folha de rosto depois. A Lista de problemas/condições está dentro do contorno amarelo.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 97.1,
+              "y": 32.0
+            }
+          ],
+          "destaques": [
+            {
+              "x": 76.1,
+              "y": 31.7,
+              "l": 20.9,
+              "a": 20.7
+            }
+          ],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Lista de problemas/condições.** Mostra o problema da pessoa para todos os profissionais que abrirem o prontuário."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "combinar",
+          "titulo": "A combinar com a coordenação",
+          "corpo": "Essas informações aparecem para **todos os profissionais da rede** que atenderem a pessoa. Combine com a coordenação quais problemas e condições devem ser incluídos e como escrever o texto do lembrete."
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "tipo": "passo",
+      "numero": "3",
+      "rotulo": "Adaptação 3",
+      "titulo": "Declarações e relatórios: escreva em Orientações",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "O PEC não tem um lugar para **declarações, relatórios e respostas a pedidos de informação**. Por isso, usamos o campo **Orientações**. O que você escreve ali pode ser **impresso** em uma folha, com a identificação da pessoa e a sua assinatura."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "faca",
+          "titulo": "Onde fica",
+          "corpo": "- Abra o **Atendimento individual** da pessoa e clique na aba **SOAP**.\n- Vá até o bloco **Plano** (a letra P).\n- Clique na aba **Orientações**."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/adaptacoes_orient_tela.webp",
+          "alt": "Aba Orientações do bloco Plano, com a caixa de texto Orientações ao cidadão preenchida com uma declaração de vínculo, os botões Cancelar e Salvar, a busca e a lista de orientações já criadas, com os ícones de imprimir, editar e excluir.",
+          "legenda": "Figura 5. Aba Orientações. O ícone de imprimir está dentro do contorno amarelo (número 10).",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 65.6,
+              "y": 8.9
+            },
+            {
+              "n": 2,
+              "x": 20.1,
+              "y": 10.4
+            },
+            {
+              "n": 3,
+              "x": 46.0,
+              "y": 15.9
+            },
+            {
+              "n": 4,
+              "x": 89.8,
+              "y": 31.1
+            },
+            {
+              "n": 5,
+              "x": 80.6,
+              "y": 52.2
+            },
+            {
+              "n": 6,
+              "x": 81.5,
+              "y": 58.6
+            },
+            {
+              "n": 7,
+              "x": 44.3,
+              "y": 67.5
+            },
+            {
+              "n": 8,
+              "x": 40.3,
+              "y": 74.1
+            },
+            {
+              "n": 9,
+              "x": 51.8,
+              "y": 83.9
+            },
+            {
+              "n": 10,
+              "x": 89.2,
+              "y": 77.0
+            }
+          ],
+          "destaques": [
+            {
+              "x": 50.2,
+              "y": 1.0,
+              "l": 8.7,
+              "a": 5.6
+            },
+            {
+              "x": 87.7,
+              "y": 81.4,
+              "l": 3.1,
+              "a": 5.2
+            }
+          ],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Aba Orientações.** Clique nela para abrir o campo."
+            },
+            {
+              "n": 2,
+              "texto": "**Orientações ao cidadão \\*.** Campo obrigatório."
+            },
+            {
+              "n": 3,
+              "texto": "**Barra de formatação.** Negrito, itálico, sublinhado, tachado e citação. Use o negrito para destacar o que importa, como a frequência."
+            },
+            {
+              "n": 4,
+              "texto": "**Caixa de texto.** Escreva a declaração ou o relatório. Use um dos modelos abaixo."
+            },
+            {
+              "n": 5,
+              "texto": "**Contador.** O texto pode ter até 4000 caracteres. Aqui aparece 151/4000."
+            },
+            {
+              "n": 6,
+              "texto": "**Cancelar e Salvar.** Clique em **Salvar** para guardar."
+            },
+            {
+              "n": 7,
+              "texto": "**Busca.** Procure pelo profissional, pelo CBO ou pelo texto da orientação. A caixa ao lado mostra só as orientações criadas por você."
+            },
+            {
+              "n": 8,
+              "texto": "**Tabela.** Lista o que já foi escrito, com data, profissional e o início do texto."
+            },
+            {
+              "n": 9,
+              "texto": "**Profissional.** Nome e cargo de quem escreveu."
+            },
+            {
+              "n": 10,
+              "texto": "**Imprimir.** O ícone da impressora gera a folha para entregar. Ao lado ficam editar (lápis) e excluir (lixeira). Passe o mouse sobre os ícones antes de clicar."
+            }
+          ]
+        },
+        {
+          "tipo": "texto",
+          "corpo": "### Como fica a folha impressa"
+        },
+        {
+          "tipo": "texto",
+          "corpo": "A folha traz o cabeçalho da unidade, os dados da pessoa, a data do atendimento, o texto que você escreveu, a linha para **assinatura**, o nome do profissional e a data. Por isso os modelos dizem “o(a) cidadão(ã) **acima identificado(a)**”: a pessoa já está identificada em cima da folha."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/adaptacoes_orient_impressao.webp",
+          "alt": "Folha impressa Orientações, com cabeçalho do Ministério da Saúde e da unidade, dados do cidadão, data e local do atendimento, texto da declaração, linha de assinatura com nome do profissional e CREF, e data.",
+          "legenda": "Figura 6. Folha impressa. O CPF foi coberto neste guia.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 36.8,
+              "y": 13.2
+            },
+            {
+              "n": 2,
+              "x": 62.6,
+              "y": 26.0
+            },
+            {
+              "n": 3,
+              "x": 22.0,
+              "y": 33.7
+            },
+            {
+              "n": 4,
+              "x": 86.8,
+              "y": 33.7
+            },
+            {
+              "n": 5,
+              "x": 54.9,
+              "y": 65.3
+            },
+            {
+              "n": 6,
+              "x": 76.9,
+              "y": 81.6
+            },
+            {
+              "n": 7,
+              "x": 74.7,
+              "y": 93.5
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Cabeçalho.** Ministério da Saúde, estado, município e nome da unidade."
+            },
+            {
+              "n": 2,
+              "texto": "**Título.** “Orientações”."
+            },
+            {
+              "n": 3,
+              "texto": "**Cidadão.** Nome, CPF e idade no dia do atendimento."
+            },
+            {
+              "n": 4,
+              "texto": "**Atendimento.** Data e hora do atendimento."
+            },
+            {
+              "n": 5,
+              "texto": "**Texto.** Aparece como você escreveu, com o negrito."
+            },
+            {
+              "n": 6,
+              "texto": "**Assinatura.** Linha para assinar, com o nome do profissional e o registro no conselho."
+            },
+            {
+              "n": 7,
+              "texto": "**Data.** Cidade e data da folha."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "combinar",
+          "titulo": "A combinar com a coordenação",
+          "corpo": "- Combine quem pode emitir cada tipo de documento e se precisa de carimbo."
+        },
+        {
+          "tipo": "texto",
+          "corpo": "### Modelos de texto"
+        },
+        {
+          "tipo": "texto",
+          "corpo": "Copie o modelo e troque o que está entre colchetes **[ ]**. Escolha uma opção quando houver várias, separadas por barra."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "Declaração de vínculo",
+          "corpo": "Declaro, para os devidos fins, que o(a) cidadão(ã) acima identificado(a) é acompanhado(a) neste CAPS desde [data do primeiro atendimento] e comparece [1 vez por semana / a cada 15 dias / 3 vezes por semana]."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "Declaração de comparecimento (um dia só)",
+          "corpo": "Declaro, para os devidos fins, que o(a) cidadão(ã) acima identificado(a) compareceu a este serviço no dia [data], no horário de [hora] às [hora], para atendimento."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "Relatório simples (para outro serviço ou para a justiça)",
+          "corpo": "O(A) cidadão(ã) acima identificado(a) é acompanhado(a) neste CAPS desde [data]. Participa de [atendimento individual / grupos / oficinas] e comparece [frequência]. Nos últimos meses, [resumo curto e objetivo: por exemplo, “mantém boa participação” ou “tem faltado com frequência”]. O acompanhamento continua. Para mais informações, entrar em contato com o técnico de referência pelo telefone [telefone do CAPS]."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "Resposta a pedido de informação",
+          "corpo": "Em resposta ao ofício/solicitação [número ou data], informo que o(a) cidadão(ã) acima identificado(a) é acompanhado(a) neste CAPS desde [data]. Outras informações sobre o caso só podem ser dadas com autorização do(a) paciente ou por ordem judicial."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Cuidado",
+          "corpo": "- Escreva só o que o documento precisa dizer. Não coloque diagnóstico nem detalhes do tratamento, a não ser que a coordenação autorize.\n- Releia antes de imprimir: data, frequência e nome.\n- Em pedidos de informação, outras informações só com autorização da pessoa ou ordem judicial."
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "tipo": "passo",
+      "numero": "4",
+      "rotulo": "Adaptação 4",
+      "titulo": "Atendimento em grupo: registre em dois lugares",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Todo **atendimento em grupo** deve ser registrado **duas vezes**: na **Atividade coletiva** e no **SOAP do Atendimento individual** de cada participante."
+        },
+        {
+          "tipo": "cartoes",
+          "itens": [
+            {
+              "numero": "1",
+              "titulo": "Atividade coletiva",
+              "texto": "Registre o grupo **uma vez**, com todos os participantes. Siga o guia da Atividade coletiva (PEC 2)."
+            },
+            {
+              "numero": "2",
+              "titulo": "SOAP individual",
+              "texto": "Abra o Atendimento individual de **cada participante** e registre o SOAP. Siga o guia do Atendimento individual (PEC 1)."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "faca",
+          "titulo": "Passo a passo",
+          "corpo": "- Termine o grupo.\n- Registre a **Atividade coletiva**, com tipo “Atendimento em grupo” e a lista de participantes.\n- Para **cada pessoa** da lista, abra o **Atendimento individual** e preencha o **SOAP**.\n- Clique em **Finalizar** em cada atendimento."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Cuidado",
+          "corpo": "- Um dos dois registros não substitui o outro. Faça os dois.\n- Confira a lista de participantes para não esquecer ninguém.\n- Escreva o SOAP de cada pessoa sobre ela."
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Resumo das adaptações",
+      "blocos": [
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "Para guardar",
+          "corpo": "- **Técnico de referência:** escreva no **Lembrete** (aba SOAP, botão Lembretes), em modo **Público**. Aparece no quadro Lembretes da Folha de rosto.\n- **Problema ou condição:** escolha na **Avaliação** e **ligue a chave** “Incluir na lista de problemas/condições”. Aparece na Lista de problemas/condições da Folha de rosto.\n- **Declarações, relatórios e respostas a pedidos de informação:** escreva em **Orientações** (aba SOAP, bloco Plano), com um dos modelos. Salve e use o ícone de imprimir para gerar a folha.\n- **Atendimento em grupo:** registre na **Atividade coletiva** e também no **SOAP do Atendimento individual** de cada participante. Os dois registros são necessários."
+        },
+        {
+          "tipo": "texto",
+          "corpo": "Novas adaptações serão acrescentadas aqui."
+        }
+      ]
+    }
+  ]
+}

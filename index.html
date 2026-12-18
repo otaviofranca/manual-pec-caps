@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Manual PEC · CAPS AD</title>
+<meta name="description" content="Manual do PEC e-SUS APS para a equipe do CAPS AD II Dr. Clidenor: aprender, consultar e tirar dúvidas.">
+<meta name="theme-color" content="#0b4f9c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/favicon.png">
+<link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Manual PEC">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="topo">
+  <a class="voltar" id="btnVoltar" href="#/" aria-label="Voltar" hidden>‹</a>
+  <a class="marca" href="#/"><img src="icones/favicon.png" alt=""><span>Manual PEC <small>CAPS AD</small></span></a>
+  <a class="icone" href="#/busca" aria-label="Buscar">⌕</a>
+</header>
+<div class="aviso-atualizar" id="avisoAtualizar" hidden>
+  <span>Nova versão do manual disponível.</span>
+  <button id="btnAtualizar">Atualizar</button>
+  <button class="fechar" id="btnDepois" aria-label="Depois">✕</button>
+</div>
+<div class="offline" id="avisoOffline" hidden>Sem internet: você está vendo a versão salva no aparelho.</div>
+<main id="app" tabindex="-1"><p class="carregando">Carregando o manual…</p></main>
+<nav class="abas" aria-label="Navegação">
+  <a href="#/" data-aba="inicio"><span>⌂</span>Início</a>
+  <a href="#/busca" data-aba="busca"><span>⌕</span>Buscar</a>
+  <a href="#/favoritos" data-aba="favoritos"><span>★</span>Salvos</a>
+  <a href="#/mais" data-aba="mais"><span>☰</span>Mais</a>
+</nav>
+<div class="zoom" id="zoom" hidden><button class="fechar" id="zoomFechar" aria-label="Fechar">✕</button><div class="zoom-area" id="zoomArea"></div></div>
+<script src="js/marked.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

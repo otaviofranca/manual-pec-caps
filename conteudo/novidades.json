@@ -1,0 +1,16 @@
+{
+  "versao_conteudo": "9",
+  "data": "2026-12-18",
+  "itens": [
+    {
+      "data": "2026-12-18",
+      "titulo": "Primeira versão do app",
+      "texto": "O Manual do PEC para o CAPS AD agora é um app. Mesmo conteúdo da versão 9 do manual em PDF."
+    },
+    {
+      "data": "2026-12-10",
+      "titulo": "Versão 9 do manual",
+      "texto": "Novo passo a passo para adicionar ou atualizar o cadastro do cidadão pela Lista de atendimentos. Médico e psicólogo inserem CID 10. Motivo da consulta (CIAP 2) não é obrigatório."
+    }
+  ]
+}

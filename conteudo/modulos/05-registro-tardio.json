@@ -1,0 +1,190 @@
+{
+  "id": "registro-tardio",
+  "ordem": 5,
+  "numero": "5",
+  "titulo": "Registro tardio",
+  "subtitulo": "Quando não foi possível registrar no dia certo.",
+  "secoes": [
+    {
+      "id": "rt-0",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "O que é o registro tardio",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "É quando o atendimento aconteceu, mas o profissional não conseguiu registrar no dia certo. Isso pode acontecer, por exemplo, por queda de internet ou de energia, ou por um atendimento fora da unidade."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "1. Anote na hora",
+          "corpo": "O atendimento continua. **Sem energia:** papel e caneta. **Sem internet:** Word, Bloco de Notas ou papel. Anote **nome, CPF/CNS, data, horário, profissional, tipo de atendimento** e um resumo do que foi feito."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "faca",
+          "titulo": "2. Lance no PEC pela função de registro tardio",
+          "corpo": "Quando o PEC voltar, **quem atendeu** faz o registro tardio, com a **data e a hora reais** do atendimento. Faça o lançamento **no mesmo dia ou no dia seguinte**. O PEC só aceita registro tardio em até **7 dias corridos**."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "3. Quando não der para usar o registro tardio",
+          "corpo": "Siga os Passos 1 a 4 abaixo (lista de atendimentos do **dia de hoje** e novo atendimento) nestes casos:\n\n- Já passaram **mais de 7 dias corridos** do atendimento.\n- A pessoa **já foi à UBS** antes de o profissional do CAPS registrar o atendimento.\n- O PEC não deixou registrar de outro jeito.\n\nNesse caminho, **informe no Subjetivo que é registro tardio**, com a data e a hora em que o atendimento aconteceu e o motivo."
+        }
+      ]
+    },
+    {
+      "id": "rt-1",
+      "tipo": "passo",
+      "numero": "1",
+      "rotulo": "Passo 1",
+      "titulo": "Coloque a pessoa na lista de atendimentos",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Na **Lista de atendimentos**, clique em **Adicionar cidadão**. Abre um formulário para colocar na lista uma pessoa que não está agendada."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/new_adicionar_cidadao_form.webp",
+          "alt": "Formulário Adicionar cidadão aberto na Lista de atendimentos, com a escolha CPF, Nome ou Data de nascimento, o campo de busca, o campo Profissional, o campo Equipe, a lista de Tipo de serviço com caixas de marcar e os botões Limpar campos e Adicionar.",
+          "legenda": "Figura R1. Adicionar cidadão à lista.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 23.8,
+              "y": 4.3
+            },
+            {
+              "n": 2,
+              "x": 15.0,
+              "y": 11.7
+            },
+            {
+              "n": 3,
+              "x": 16.2,
+              "y": 27.7
+            },
+            {
+              "n": 4,
+              "x": 14.0,
+              "y": 39.5
+            },
+            {
+              "n": 5,
+              "x": 57.8,
+              "y": 11.7
+            },
+            {
+              "n": 6,
+              "x": 80.0,
+              "y": 48.0
+            },
+            {
+              "n": 7,
+              "x": 92.9,
+              "y": 48.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Adicionar cidadão / Cancelar adição.** O mesmo botão abre e fecha o formulário."
+            },
+            {
+              "n": 2,
+              "texto": "**Cidadão.** Escolha como procurar (CPF, Nome ou Data de nascimento), digite no campo e selecione a pessoa. Para treinar, use um cadastro de teste."
+            },
+            {
+              "n": 3,
+              "texto": "**Profissional.** Escolha quem fez o atendimento. É importante: a produção sai no nome dele."
+            },
+            {
+              "n": 4,
+              "texto": "**Equipe.** Escolha a equipe, se houver."
+            },
+            {
+              "n": 5,
+              "texto": "**Tipo de serviço.** Marque o que se aplica. O PEC mostra opções como Demanda espontânea, Procedimentos e Urgência. Combine com a coordenação qual marcar no CAPS."
+            },
+            {
+              "n": 6,
+              "texto": "**Limpar campos.** Apaga o que foi digitado."
+            },
+            {
+              "n": 7,
+              "texto": "**Adicionar.** Coloca a pessoa na lista de atendimentos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt-2",
+      "tipo": "passo",
+      "numero": "2",
+      "rotulo": "Passo 2",
+      "titulo": "Abra um novo atendimento",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Na lista, a pessoa aparece como “Aguardando atendimento”. Clique no **ícone do meio** (Atender) para abrir o atendimento individual. Não use o primeiro ícone, o da escuta inicial."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "faca",
+          "titulo": "Faça",
+          "corpo": "- Abra o atendimento pelo ícone do meio.\n- Confira o nome e a idade no alto da tela."
+        }
+      ]
+    },
+    {
+      "id": "rt-3",
+      "tipo": "passo",
+      "numero": "3",
+      "rotulo": "Passo 3",
+      "titulo": "No Subjetivo, diga que é registro tardio",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Abra a aba **SOAP** e escreva no **Subjetivo**. A primeira frase deve dizer que é um **registro tardio**, com o **motivo** de não ter registrado na data correta e a **data em que o atendimento aconteceu de verdade**. Depois escreva o atendimento normalmente (veja o Passo 2 do Módulo 2)."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "Exemplos de abertura do Subjetivo",
+          "corpo": "- \"REGISTRO TARDIO. Atendimento realizado em 05/12/2026. Não foi registrado no dia por falta de internet no CAPS.\"\n- \"REGISTRO TARDIO. Atendimento realizado em 05/12/2026. Não foi registrado no dia por queda de energia.\"\n- \"REGISTRO TARDIO. Atendimento realizado em 05/12/2026 fora da unidade (visita domiciliar). O registro foi feito ao voltar ao CAPS.\"\n- \"REGISTRO TARDIO. Atendimento realizado em 25/11/2026. Passaram mais de 7 dias e o PEC não permite mais o registro tardio.\"\n- \"REGISTRO TARDIO. Atendimento realizado em 05/12/2026. A pessoa foi à UBS antes de o atendimento do CAPS ser registrado.\"\n- \"REGISTRO TARDIO. Atendimento realizado em 05/12/2026. Não foi registrado no dia porque o sistema não permitiu salvar. O problema foi avisado à coordenação.\""
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Seja sempre claro",
+          "corpo": "- Escreva a **data real** do atendimento. Sem ela, a equipe pensa que foi hoje.\n- Escreva o **motivo** de verdade, em uma frase simples.\n- Depois do texto de abertura, siga o SOAP completo: Objetivo, Avaliação e Plano."
+        }
+      ]
+    },
+    {
+      "id": "rt-4",
+      "tipo": "passo",
+      "numero": "4",
+      "rotulo": "Passo 4",
+      "titulo": "Finalize o atendimento",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Termine como em qualquer atendimento: confira a **Finalização** e clique em **Finalizar**. Sem finalizar, o atendimento **não entra no histórico** nem na produção."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Atendimento em grupo",
+          "corpo": "Se o registro tardio é de um **atendimento em grupo**, faça nos dois lugares: na **Atividade coletiva** (Módulo 3) e no **SOAP de cada participante**, com o texto de registro tardio em cada um."
+        }
+      ]
+    }
+  ]
+}

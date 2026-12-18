@@ -1,0 +1,1052 @@
+{
+  "id": "agenda",
+  "ordem": 1,
+  "numero": "1",
+  "titulo": "Agenda",
+  "subtitulo": "Marcar, conferir e mandar para a lista de atendimentos.",
+  "secoes": [
+    {
+      "id": "ag-0",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "O que a Agenda faz",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Na Agenda você marca o dia e a hora em que a pessoa vem ao CAPS. No dia, o agendado entra na Lista de atendimentos com um clique."
+        },
+        {
+          "tipo": "cartoes",
+          "itens": [
+            {
+              "numero": "1",
+              "titulo": "Escolha o profissional",
+              "texto": "A agenda é de cada profissional. Escolha de quem é a agenda antes de marcar."
+            },
+            {
+              "numero": "2",
+              "titulo": "Marque o horário",
+              "texto": "Escolha o dia, o horário e a pessoa. Depois clique em Salvar."
+            },
+            {
+              "numero": "3",
+              "titulo": "No dia, mande para a lista",
+              "texto": "Quando a pessoa chegar, use o ícone “Inserir na lista de atendimento”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ag-1",
+      "tipo": "passo",
+      "numero": "1",
+      "rotulo": "Passo 1",
+      "titulo": "Abra a Agenda",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Clique em **Módulos** (canto de cima, à esquerda) e depois em **Agenda**. A tela abre no dia de hoje, mas ainda sem nenhum profissional escolhido."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/new_agenda_vazia.webp",
+          "alt": "Tela da Agenda do PEC com o calendário de dezembro de 2026 à esquerda, o dia 9 marcado, a busca de profissional no alto à direita e o campo Agenda do cidadão embaixo do calendário.",
+          "legenda": "Figura A1. Agenda ao abrir, ainda sem profissional escolhido.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 2.8,
+              "y": 19.2
+            },
+            {
+              "n": 2,
+              "x": 12.6,
+              "y": 24.0
+            },
+            {
+              "n": 3,
+              "x": 28.7,
+              "y": 24.0
+            },
+            {
+              "n": 4,
+              "x": 58.8,
+              "y": 32.1
+            },
+            {
+              "n": 5,
+              "x": 83.2,
+              "y": 32.1
+            },
+            {
+              "n": 6,
+              "x": 87.8,
+              "y": 32.1
+            },
+            {
+              "n": 7,
+              "x": 25.8,
+              "y": 73.9
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Módulos.** Abre o menu com todos os módulos do PEC. A Agenda é um deles."
+            },
+            {
+              "n": 2,
+              "texto": "**Hoje.** Volta o calendário para o dia de hoje."
+            },
+            {
+              "n": 3,
+              "texto": "**Calendário.** As setas passam para o mês anterior ou para o próximo. O dia em azul é o dia que a agenda mostra. Clique em outro número para mudar de dia."
+            },
+            {
+              "n": 4,
+              "texto": "**Busca de profissional.** Digite o nome, o CNS, a equipe ou a ocupação (CBO). A tela só mostra horários depois que você escolhe um profissional."
+            },
+            {
+              "n": 5,
+              "texto": "**Fixar profissional.** O alfinete coloca o profissional escolhido em “Acesso rápido”, para achar mais fácil da próxima vez."
+            },
+            {
+              "n": 6,
+              "texto": "**Impressora.** Ícone de impressão da agenda. Passe o mouse em cima para ver o que ele faz no seu perfil."
+            },
+            {
+              "n": 7,
+              "texto": "**Agenda do cidadão.** Em vez de ver a agenda de um profissional, aqui você procura os horários marcados para uma **pessoa**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ag-2",
+      "tipo": "passo",
+      "numero": "2",
+      "rotulo": "Passo 2",
+      "titulo": "Escolha o profissional",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Clique na seta do campo de busca. A lista mostra os profissionais da unidade, com a ocupação (CBO) e a equipe de cada um."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/new_agenda_lista_profissionais.webp",
+          "alt": "Lista aberta de profissionais na Agenda, com os títulos Acesso rápido e Outros Profissionais, o nome, a ocupação (CBO) e a equipe de cada profissional, e a caixa Mostrar lotações inativas. Os números de CPF estão cobertos.",
+          "legenda": "Figura A2. Lista de profissionais. Os números de CPF foram cobertos.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 58.8,
+              "y": 32.1
+            },
+            {
+              "n": 2,
+              "x": 76.2,
+              "y": 40.8
+            },
+            {
+              "n": 3,
+              "x": 76.2,
+              "y": 53.9
+            },
+            {
+              "n": 4,
+              "x": 76.2,
+              "y": 65.3
+            },
+            {
+              "n": 5,
+              "x": 78.8,
+              "y": 84.1
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Campo de busca.** Digite parte do nome para encurtar a lista."
+            },
+            {
+              "n": 2,
+              "texto": "**Acesso rápido.** Aqui ficam os profissionais que você fixou com o alfinete."
+            },
+            {
+              "n": 3,
+              "texto": "**Outros profissionais.** Todos os outros da unidade."
+            },
+            {
+              "n": 4,
+              "texto": "**Cada profissional.** Mostra o nome, a ocupação (CBO) e a equipe. Clique no nome para abrir a agenda dele."
+            },
+            {
+              "n": 5,
+              "texto": "**Mostrar lotações inativas ou sem agenda com agendamentos futuros.** Deixe desmarcada no dia a dia. Marque só se procurar um profissional que não aparece."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Atenção",
+          "corpo": "Só aparece na lista quem está cadastrado na unidade. Se faltar alguém, avise a coordenação."
+        }
+      ]
+    },
+    {
+      "id": "ag-3",
+      "tipo": "passo",
+      "numero": "3",
+      "rotulo": "Passo 3",
+      "titulo": "Veja os horários do dia",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Depois de escolher, o nome aparece no campo de busca, com a ocupação e a equipe logo abaixo. Embaixo ficam os horários do dia, de 10 em 10 minutos."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/new_agenda_profissional.webp",
+          "alt": "Agenda de uma assistente social no dia 9 de dezembro, com o calendário mostrando dias em verde, a ocupação e a equipe abaixo do nome e a grade de horários com o botão Adicionar agendamento.",
+          "legenda": "Figura A3. Agenda de um profissional, com os horários livres.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 58.8,
+              "y": 32.1
+            },
+            {
+              "n": 2,
+              "x": 75.0,
+              "y": 40.8
+            },
+            {
+              "n": 3,
+              "x": 6.0,
+              "y": 53.4
+            },
+            {
+              "n": 4,
+              "x": 87.5,
+              "y": 45.3
+            },
+            {
+              "n": 5,
+              "x": 87.5,
+              "y": 59.8
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Profissional escolhido.** O X limpa a escolha, caso você queira trocar de profissional."
+            },
+            {
+              "n": 2,
+              "texto": "**Ocupação e equipe.** Confira que é mesmo o profissional certo."
+            },
+            {
+              "n": 3,
+              "texto": "**Dias em verde.** São os dias com agenda para esse profissional. Clique em um deles para ver o dia."
+            },
+            {
+              "n": 4,
+              "texto": "**Horários.** Cada linha é um horário de 10 minutos."
+            },
+            {
+              "n": 5,
+              "texto": "**Adicionar agendamento.** Passe o mouse na linha do horário e clique nesse botão para marcar uma pessoa naquele horário."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ag-4",
+      "tipo": "passo",
+      "numero": "4",
+      "rotulo": "Passo 4",
+      "titulo": "Preencha o agendamento",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Ao clicar em Adicionar agendamento, abre uma janela. Ela já vem com a **data** e o **horário** que você clicou. Falta escolher a pessoa."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/new_agendamento_form_base.webp",
+          "alt": "Janela de agendamento com os campos Data, Horário inicial, Horário final, Cidadão, Local de atendimento fora da UBS, dados de contato (e-mail e telefone celular), Observações e os botões Cancelar e Salvar.",
+          "legenda": "Figura A4. Janela “Adicionar agendamento” (aba Consulta).",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 11.5,
+              "y": 5.7
+            },
+            {
+              "n": 2,
+              "x": 39.0,
+              "y": 5.7
+            },
+            {
+              "n": 3,
+              "x": 61.5,
+              "y": 5.7
+            },
+            {
+              "n": 4,
+              "x": 12.8,
+              "y": 16.9
+            },
+            {
+              "n": 5,
+              "x": 72.2,
+              "y": 16.9
+            },
+            {
+              "n": 6,
+              "x": 29.8,
+              "y": 29.7
+            },
+            {
+              "n": 7,
+              "x": 15.8,
+              "y": 56.8
+            },
+            {
+              "n": 8,
+              "x": 23.2,
+              "y": 73.2
+            },
+            {
+              "n": 9,
+              "x": 54.2,
+              "y": 73.2
+            },
+            {
+              "n": 10,
+              "x": 72.4,
+              "y": 73.2
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Data.** Vem preenchida. Se precisar, clique no calendário para mudar."
+            },
+            {
+              "n": 2,
+              "texto": "**Horário inicial.** Vem com o horário que você clicou."
+            },
+            {
+              "n": 3,
+              "texto": "**Horário final.** Quando a pessoa deve terminar. O “i” ao lado explica o campo."
+            },
+            {
+              "n": 4,
+              "texto": "**Cidadão.** Obrigatório. Escreva o nome ou o CPF e escolha a pessoa na lista (próximo passo)."
+            },
+            {
+              "n": 5,
+              "texto": "**Local de atendimento fora da UBS.** Use quando o atendimento não for na unidade, por exemplo uma visita. Pode ficar em branco."
+            },
+            {
+              "n": 6,
+              "texto": "**Dados de contato.** Depois que você escolhe a pessoa, o telefone e o e-mail cadastrados aparecem aqui. O comprovante só vai por e-mail se a pessoa tiver e-mail cadastrado."
+            },
+            {
+              "n": 7,
+              "texto": "**Observações.** Campo livre, até 200 letras. Use para um aviso curto sobre o agendamento."
+            },
+            {
+              "n": 8,
+              "texto": "**Imprimir comprovante ao salvar.** Marque se quiser entregar o comprovante em papel."
+            },
+            {
+              "n": 9,
+              "texto": "**Cancelar.** Fecha a janela sem marcar nada."
+            },
+            {
+              "n": 10,
+              "texto": "**Salvar.** Marca o agendamento."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "combinar",
+          "titulo": "Reserva e Entre profissionais",
+          "corpo": "No alto da janela há três abas: **Consulta**, **Reserva** e **Entre profissionais**. Neste manual usamos a aba **Consulta**, que é a de agendar uma pessoa."
+        }
+      ]
+    },
+    {
+      "id": "ag-5",
+      "tipo": "passo",
+      "numero": "5",
+      "rotulo": "Passo 5",
+      "titulo": "Escolha a pessoa",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Clique no campo **Cidadão** e digite parte do nome. Para treinar, digite **teste**: aparecem os cadastros de teste."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/new_agendamento_busca_cidadao.webp",
+          "alt": "Campo Cidadão com a palavra teste digitada e a lista de resultados mostrando o nome em letras maiúsculas, o CPF, a data de nascimento e o nome da mãe de cada pessoa. Os CPFs estão cobertos.",
+          "legenda": "Figura A5. Busca de cidadão. Os CPFs foram cobertos.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 25.0,
+              "y": 64.2
+            },
+            {
+              "n": 2,
+              "x": 50.0,
+              "y": 74.1
+            },
+            {
+              "n": 3,
+              "x": 50.0,
+              "y": 80.3
+            },
+            {
+              "n": 4,
+              "x": 73.5,
+              "y": 76.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Campo Cidadão.** Digite o nome ou o CPF. A lista aparece depois de alguns instantes."
+            },
+            {
+              "n": 2,
+              "texto": "**Nome.** Em letras maiúsculas e negrito."
+            },
+            {
+              "n": 3,
+              "texto": "**CPF, nascimento e nome da mãe.** Use para ter certeza de que é a pessoa certa, principalmente quando há nomes parecidos."
+            },
+            {
+              "n": 4,
+              "texto": "**Barra de rolagem.** Se houver mais resultados, role a lista para ver todos."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Se a pessoa não aparecer",
+          "corpo": "Procure de outra forma (CPF, nome completo). Só use **Adicionar cadastro** se não achar a pessoa de jeito nenhum. Isso evita cadastro repetido. Veja o passo a passo em **“Adicionar ou atualizar o cadastro do cidadão”**, no fim deste módulo."
+        }
+      ]
+    },
+    {
+      "id": "ag-6",
+      "tipo": "passo",
+      "numero": "6",
+      "rotulo": "Passo 6",
+      "titulo": "Confira e conheça as opções",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Clique em **Salvar**. O PEC mostra uma faixa verde com a frase **“Agendamento de consulta cadastrado com sucesso”**. O nome da pessoa aparece no horário."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/new_agendamento_menu.webp",
+          "alt": "Agendamento salvo no horário de 07:40, com o nome da pessoa, um ícone de telefone, as observações e três ícones à direita. O menu de três pontos está aberto com as opções Visualizar prontuário, Editar, Imprimir agendamento e Cancelar.",
+          "legenda": "Figura A6. Agendamento salvo, com o menu de três pontos aberto.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 53.8,
+              "y": 36.6
+            },
+            {
+              "n": 2,
+              "x": 65.0,
+              "y": 36.6
+            },
+            {
+              "n": 3,
+              "x": 74.5,
+              "y": 36.6
+            },
+            {
+              "n": 4,
+              "x": 79.9,
+              "y": 36.6
+            },
+            {
+              "n": 5,
+              "x": 85.4,
+              "y": 36.6
+            },
+            {
+              "n": 6,
+              "x": 70.5,
+              "y": 49.7
+            },
+            {
+              "n": 7,
+              "x": 70.5,
+              "y": 55.4
+            },
+            {
+              "n": 8,
+              "x": 70.5,
+              "y": 61.0
+            },
+            {
+              "n": 9,
+              "x": 70.5,
+              "y": 66.5
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Nome da pessoa.** Fica no horário marcado."
+            },
+            {
+              "n": 2,
+              "texto": "**Telefone.** Mostra que a pessoa tem telefone cadastrado."
+            },
+            {
+              "n": 3,
+              "texto": "**Inserir na lista de atendimento.** Use no dia, quando a pessoa chegar (Passo 7)."
+            },
+            {
+              "n": 4,
+              "texto": "**Informar falta.** Só pode ser usado depois da hora marcada. Se tentar antes, o PEC avisa: “Só será possível informar falta hoje após” o horário."
+            },
+            {
+              "n": 5,
+              "texto": "**Três pontos.** Abre o menu com as opções abaixo."
+            },
+            {
+              "n": 6,
+              "texto": "**Visualizar prontuário.** Abre o prontuário da pessoa."
+            },
+            {
+              "n": 7,
+              "texto": "**Editar.** Muda dados do agendamento."
+            },
+            {
+              "n": 8,
+              "texto": "**Imprimir agendamento.** Imprime o comprovante."
+            },
+            {
+              "n": 9,
+              "texto": "**Cancelar.** Cancela o agendamento. Use quando a pessoa avisar que não vem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ag-7",
+      "tipo": "passo",
+      "numero": "7",
+      "rotulo": "Passo 7",
+      "titulo": "No dia: mande para a lista de atendimentos",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "No dia, quando a pessoa chegar, vá na Agenda do profissional e clique no ícone **Inserir na lista de atendimento**. O PEC avisa: **“O atendimento de (nome) foi incluído na lista”**. Depois abra a **Lista de atendimentos**."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/new_lista_com_agendado.webp",
+          "alt": "Lista de atendimentos com duas pessoas. A segunda linha mostra uma etiqueta com o horário agendado e o nome do profissional, e três ícones à direita.",
+          "legenda": "Figura A7. Pessoa agendada já na Lista de atendimentos. O contorno amarelo marca o botão Atender.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 23.2,
+              "y": 85.9
+            },
+            {
+              "n": 2,
+              "x": 53.8,
+              "y": 85.2
+            },
+            {
+              "n": 3,
+              "x": 81.4,
+              "y": 95.3
+            },
+            {
+              "n": 4,
+              "x": 86.4,
+              "y": 95.3
+            },
+            {
+              "n": 5,
+              "x": 91.4,
+              "y": 95.3
+            }
+          ],
+          "destaques": [
+            {
+              "x": 84.0,
+              "y": 86.2,
+              "l": 4.8,
+              "a": 5.5
+            }
+          ],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Nome da pessoa.** Agora ela está na lista de hoje."
+            },
+            {
+              "n": 2,
+              "texto": "**Etiqueta do agendamento.** Mostra o horário marcado e o profissional da agenda."
+            },
+            {
+              "n": 3,
+              "texto": "**Primeiro ícone.** É o da escuta inicial (pré-atendimento). **No CAPS não usamos.**"
+            },
+            {
+              "n": 4,
+              "texto": "**Botão Atender (ícone do meio).** É por ele que você abre o atendimento individual."
+            },
+            {
+              "n": 5,
+              "texto": "**Três pontos.** Mais opções (veja a Etapa I do Módulo 2)."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Cuidado com o primeiro ícone",
+          "corpo": "Se você clicar no primeiro ícone (escuta inicial), a pessoa fica marcada como “em escuta inicial” e o botão Atender fica bloqueado com o aviso “Cidadão está em pré-atendimento”. No CAPS, atenda sempre pelo **ícone do meio**."
+        }
+      ]
+    },
+    {
+      "id": "cad-0",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Adicionar ou atualizar o cadastro do cidadão",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Quando a pessoa não aparece na busca, ou o cadastro dela está desatualizado, o caminho começa na **Lista de atendimentos**. Antes de criar um cadastro novo, procure na **base local** (o PEC de Teresina) e na **base nacional** (CADSUS). Isso evita cadastro repetido."
+        }
+      ]
+    },
+    {
+      "id": "cad-1",
+      "tipo": "passo",
+      "numero": "1",
+      "rotulo": "Passo 1",
+      "titulo": "Na Lista de atendimentos, clique em Adicionar cidadão",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Na **Lista de atendimentos**, clique no botão azul **Adicionar cidadão**. No campo **Cidadão**, escolha como buscar: **CPF**, **Nome** ou **Data de nascimento**, e digite."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/cad_lista_adicionar.webp",
+          "alt": "Lista de atendimentos com o formulário Adicionar cidadão aberto: campo Cidadão com as opções CPF, Nome e Data de nascimento.",
+          "legenda": "Figura C1. Adicionar cidadão na Lista de atendimentos.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 24.0,
+              "y": 52.0
+            },
+            {
+              "n": 2,
+              "x": 41.0,
+              "y": 69.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Adicionar cidadão.** Abre o formulário. Com ele aberto, o botão vira **Cancelar adição**."
+            },
+            {
+              "n": 2,
+              "texto": "**Cidadão \\*.** Escolha CPF, Nome ou Data de nascimento e digite. O CPF completo é a busca mais segura."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cad-2",
+      "tipo": "passo",
+      "numero": "2",
+      "rotulo": "Passo 2",
+      "titulo": "Achou a pessoa? Se não, use Adicionar cadastro",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "A lista mostra as pessoas encontradas, com CPF, nascimento e nome da mãe. Se a pessoa aparecer, escolha o nome e siga o atendimento. Se não aparecer, tente outro dado (CPF, nome completo, data de nascimento). Só depois clique em **Adicionar cadastro**."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/cad_lista_encontrado.webp",
+          "alt": "Busca por nome mostrando o cadastro de teste encontrado e, abaixo, o botão Adicionar cadastro.",
+          "legenda": "Figura C2. Pessoa encontrada na busca. O CPF foi coberto.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 59.0,
+              "y": 80.0
+            },
+            {
+              "n": 2,
+              "x": 59.0,
+              "y": 91.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Pessoa encontrada.** Confira o nome da mãe e a data de nascimento antes de escolher."
+            },
+            {
+              "n": 2,
+              "texto": "**Adicionar cadastro.** “Cadastre somente se não o encontrar na busca.”"
+            }
+          ]
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/cad_lista_nao_encontrado.webp",
+          "alt": "Busca por nome sem resultado, com a mensagem Não foi possível localizar um cidadão e o botão Adicionar cadastro.",
+          "legenda": "Figura C3. Pessoa não encontrada.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 59.0,
+              "y": 75.0
+            },
+            {
+              "n": 2,
+              "x": 59.0,
+              "y": 82.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Não foi possível localizar um cidadão.** Tente buscar por outro dado."
+            },
+            {
+              "n": 2,
+              "texto": "**Adicionar cadastro.** Abre a tela Cadastro individual (Passo 3)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cad-3",
+      "tipo": "passo",
+      "numero": "3",
+      "rotulo": "Passo 3",
+      "titulo": "Procure na base local e na base nacional",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "A tela **Cadastro individual** mostra duas partes. **Cadastros na base local** são as pessoas que já estão no PEC de Teresina. **Cadastros na base nacional** busca a pessoa no CADSUS, o cadastro nacional do SUS."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/cad_cad_local.webp",
+          "alt": "Tela Cadastro individual com um cadastro na base local e o botão Pesquisar na base nacional, com a dica de que é preciso certificado e login gov.br.",
+          "legenda": "Figura C4. Base local e base nacional. O CPF foi coberto.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 27.0,
+              "y": 38.0
+            },
+            {
+              "n": 2,
+              "x": 96.0,
+              "y": 47.0
+            },
+            {
+              "n": 3,
+              "x": 70.0,
+              "y": 76.0
+            },
+            {
+              "n": 4,
+              "x": 76.0,
+              "y": 93.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Cadastro na base local.** A pessoa já existe no PEC. Não crie outro: use **Atualizar cadastro** (Passo 4)."
+            },
+            {
+              "n": 2,
+              "texto": "**Visualizar e três pontos.** Abrem o cadastro e as outras opções."
+            },
+            {
+              "n": 3,
+              "texto": "**Pesquisar na base nacional.** Só funciona com o **login gov.br** válido (botão **Entrar com gov.br**, no alto) e o certificado configurado. Se a pessoa aparecer na base nacional, use esse cadastro em vez de criar um novo."
+            },
+            {
+              "n": 4,
+              "texto": "**Adicionar cadastro.** Só quando a pessoa não aparecer em nenhuma das duas bases."
+            }
+          ]
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/cad_cad_nenhum.webp",
+          "alt": "Busca sem resultado na base local e aviso de que não foi possível se conectar à base nacional do CADSUS.",
+          "legenda": "Figura C5. Nenhum cadastro encontrado e sem conexão com o CADSUS.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 92.0,
+              "y": 10.0
+            },
+            {
+              "n": 2,
+              "x": 88.0,
+              "y": 83.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Avisos.** “Nenhum resultado encontrado na base local” e “Não foi possível se conectar à base nacional do CADSUS”. O segundo aparece quando não há login gov.br válido ou certificado."
+            },
+            {
+              "n": 2,
+              "texto": "**Adicionar cadastro.** Abre um cadastro novo, em branco."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cad-4",
+      "tipo": "passo",
+      "numero": "4",
+      "rotulo": "Passo 4",
+      "titulo": "Para atualizar: três pontos e Atualizar cadastro",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Se a pessoa já está na base local mas com dados errados ou faltando, clique nos **três pontos** ao lado de Visualizar e escolha **Atualizar cadastro**."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/cad_cad_menu.webp",
+          "alt": "Menu dos três pontos aberto com as opções Atualizar cadastro, Gerar autorização para retirada de absorventes e Ver agendamentos.",
+          "legenda": "Figura C6. Atualizar cadastro.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 59.0,
+              "y": 53.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Atualizar cadastro.** Abre o formulário com os dados da pessoa para corrigir ou completar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cad-5",
+      "tipo": "passo",
+      "numero": "5",
+      "rotulo": "Passo 5",
+      "titulo": "Entre com o gov.br para sincronizar com o CADSUS",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Ao adicionar ou atualizar, o PEC pede o **login gov.br**. Com ele, o cadastro é sincronizado com o CADSUS e a pessoa fica com os mesmos dados em toda a rede."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/cad_cad_govbr.webp",
+          "alt": "Janela Login gov.br expirado, com os botões Cancelar e Continuar sem login.",
+          "legenda": "Figura C7. Aviso de login gov.br.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 79.0,
+              "y": 44.0
+            },
+            {
+              "n": 2,
+              "x": 39.0,
+              "y": 70.0
+            },
+            {
+              "n": 3,
+              "x": 79.0,
+              "y": 70.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Login gov.br expirado.** Sem o login, as alterações feitas no PEC **não são sincronizadas com o CADSUS**."
+            },
+            {
+              "n": 2,
+              "texto": "**Cancelar.** Volte, clique em **Entrar com gov.br** e faça o login antes de continuar. É o caminho recomendado."
+            },
+            {
+              "n": 3,
+              "texto": "**Continuar sem login.** O cadastro fica salvo só no PEC, sem atualizar a base nacional."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cad-6",
+      "tipo": "passo",
+      "numero": "6",
+      "rotulo": "Passo 6",
+      "titulo": "Preencha o formulário e salve",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "O formulário tem os blocos **Dados pessoais**, **Contatos**, **Equipe de referência**, **Residência** e **Compartilhamento de prontuário**. Os campos com **asterisco (\\*)** são obrigatórios. Ao atualizar, ao abrir o formulário o PEC verifica os dados mais recentes da pessoa no CADSUS."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/cad_cad_form.webp",
+          "alt": "Formulário Cadastro individual, bloco Dados pessoais, com CPF, CNS, nome completo, data de nascimento, sexo e raça/cor.",
+          "legenda": "Figura C8. Início do formulário. O CPF foi coberto.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 47.0,
+              "y": 49.0
+            },
+            {
+              "n": 2,
+              "x": 50.0,
+              "y": 61.0
+            },
+            {
+              "n": 3,
+              "x": 50.0,
+              "y": 72.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**CPF \\*.** Se a pessoa não tiver, marque “Cidadão não possui CPF”."
+            },
+            {
+              "n": 2,
+              "texto": "**CNS.** Cartão Nacional de Saúde, se a pessoa tiver."
+            },
+            {
+              "n": 3,
+              "texto": "**Nome completo \\*.** Escreva o nome inteiro, sem abreviar."
+            }
+          ]
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/cad_cad_fim.webp",
+          "alt": "Fim do formulário com o bloco Compartilhamento de prontuário e os botões Cancelar e Salvar.",
+          "legenda": "Figura C9. Fim do formulário.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 91.0,
+              "y": 80.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Salvar.** Guarda o cadastro. Depois, volte à Lista de atendimentos e adicione a pessoa (Passo 1)."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Oriente o usuário a procurar a UBS",
+          "corpo": "O SAME pode adicionar o usuário na base local, mas deve orientá-lo a atualizar o cadastro completo na UBS de referência (veja o início do Módulo 2)."
+        }
+      ]
+    },
+    {
+      "id": "ag-mda",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Atendimentos coletivos: entregue o MDA ao SAME",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Nos atendimentos coletivos (grupos e oficinas), o profissional entrega o **MDA** ao **SAME**. O SAME insere os participantes na **Lista de atendimentos**. Depois, o profissional abre cada um pela lista e registra o atendimento (veja o Módulo 3)."
+        },
+        {
+          "tipo": "fluxo",
+          "etapas": [
+            {
+              "titulo": "Grupo",
+              "texto": "o profissional preenche o MDA"
+            },
+            {
+              "titulo": "SAME",
+              "texto": "coloca os participantes na Lista de atendimentos"
+            },
+            {
+              "titulo": "Registro",
+              "texto": "o profissional registra cada participante"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

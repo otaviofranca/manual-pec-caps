@@ -1,0 +1,163 @@
+# Painel de edição do Manual PEC · CAPS AD (Sveltia CMS)
+# >>> TROQUE "SEU-USUARIO" pelo usuário ou organização do GitHub dono do repositório <<<
+backend:
+  name: github
+  repo: otaviofranca/manual-pec-caps
+  branch: main
+  commit_messages:
+    create: "Manual: cria {{collection}} “{{slug}}”"
+    update: "Manual: atualiza {{collection}} “{{slug}}”"
+    delete: "Manual: apaga {{collection}} “{{slug}}”"
+    uploadMedia: "Manual: envia imagem “{{path}}”"
+    deleteMedia: "Manual: apaga imagem “{{path}}”"
+
+media_folder: conteudo/imagens
+public_folder: conteudo/imagens
+
+collections:
+  - name: modulos
+    label: Módulos do manual
+    label_singular: Módulo
+    description: "Cada módulo é uma parte do manual (Agenda, Atendimento individual…). Depois de salvar, o site é publicado sozinho em 1 a 2 minutos e os aparelhos recebem o aviso de nova versão."
+    folder: conteudo/modulos
+    format: json
+    extension: json
+    create: true
+    slug: "{{ordem}}-{{id}}"
+    identifier_field: titulo
+    summary: "{{ordem}} · {{titulo}}"
+    sortable_fields: [ordem, titulo]
+    fields:
+      - { name: id, label: "Identificador (sem espaços nem acentos, ex.: agenda)", widget: string, pattern: ['^[a-z0-9-]+$', 'Use só letras minúsculas, números e hífen'] }
+      - { name: ordem, label: "Ordem no app (0 = primeiro)", widget: number, value_type: int }
+      - { name: numero, label: "Número do módulo (vazio na introdução)", widget: string, required: false }
+      - { name: titulo, label: Título, widget: string }
+      - { name: subtitulo, label: Subtítulo, widget: string, required: false }
+      - name: secoes
+        label: Seções (passos)
+        label_singular: Seção
+        widget: list
+        summary: "{{fields.numero}} {{fields.titulo}}"
+        fields:
+          - { name: id, label: "Identificador da seção (sem espaços, único no módulo)", widget: string }
+          - { name: tipo, label: Tipo, widget: select, options: [{label: "Passo numerado", value: passo}, {label: "Bloco de texto", value: bloco}], default: passo }
+          - { name: numero, label: "Número do passo", widget: string, required: false }
+          - { name: rotulo, label: "Rótulo pequeno acima do título (ex.: Passo 2 · Parte S)", widget: string, required: false }
+          - { name: titulo, label: Título, widget: string }
+          - name: blocos
+            label: Conteúdo
+            label_singular: bloco
+            widget: list
+            typeKey: tipo
+            types:
+              - name: texto
+                label: Texto
+                widget: object
+                summary: "{{fields.corpo | truncate(60)}}"
+                fields:
+                  - { name: corpo, label: Texto, widget: markdown }
+              - name: figura
+                label: Figura (print com números)
+                widget: object
+                summary: "{{fields.legenda}}"
+                fields:
+                  - { name: imagem, label: Imagem, widget: image }
+                  - { name: alt, label: "Descrição da imagem (para leitores de tela)", widget: text }
+                  - { name: legenda, label: "Legenda (ex.: Figura 3. …)", widget: string, required: false }
+                  - name: pinos
+                    label: "Números na imagem (posição em %; use Mais › Ferramenta para quem edita)"
+                    label_singular: número
+                    widget: list
+                    required: false
+                    summary: "{{fields.n}} → x {{fields.x}} / y {{fields.y}}"
+                    fields:
+                      - { name: n, label: Número, widget: number, value_type: int }
+                      - { name: x, label: "x (% da esquerda)", widget: number, value_type: float }
+                      - { name: y, label: "y (% do topo)", widget: number, value_type: float }
+                  - name: destaques
+                    label: Contornos amarelos (opcional)
+                    widget: list
+                    required: false
+                    fields:
+                      - { name: x, label: "x (%)", widget: number, value_type: float }
+                      - { name: y, label: "y (%)", widget: number, value_type: float }
+                      - { name: l, label: "largura (%)", widget: number, value_type: float }
+                      - { name: a, label: "altura (%)", widget: number, value_type: float }
+                  - name: itens
+                    label: Explicação de cada número
+                    label_singular: explicação
+                    widget: list
+                    required: false
+                    summary: "{{fields.n}}. {{fields.texto | truncate(50)}}"
+                    fields:
+                      - { name: n, label: Número, widget: number, value_type: int }
+                      - { name: texto, label: Explicação, widget: markdown }
+              - name: caixa
+                label: Quadro de destaque
+                widget: object
+                summary: "{{fields.titulo}}"
+                fields:
+                  - name: estilo
+                    label: Estilo
+                    widget: select
+                    default: atencao
+                    options:
+                      - { label: "Atenção (amarelo)", value: atencao }
+                      - { label: "Exemplo / dica (azul)", value: exemplo }
+                      - { label: "Combinar com a coordenação (lilás)", value: combinar }
+                      - { label: "Faça (verde)", value: faca }
+                      - { label: "Não faça (vermelho)", value: naofaca }
+                  - { name: titulo, label: Título, widget: string, required: false }
+                  - { name: corpo, label: Texto, widget: markdown }
+              - name: cartoes
+                label: Cartões lado a lado
+                widget: object
+                fields:
+                  - name: itens
+                    label: Cartões
+                    label_singular: cartão
+                    widget: list
+                    fields:
+                      - { name: numero, label: "Número ou letra (opcional)", widget: string, required: false }
+                      - { name: titulo, label: Título, widget: string, required: false }
+                      - { name: texto, label: Texto, widget: markdown, required: false }
+              - name: fluxo
+                label: Fluxo (etapas em sequência)
+                widget: object
+                fields:
+                  - name: etapas
+                    label: Etapas
+                    label_singular: etapa
+                    widget: list
+                    fields:
+                      - { name: titulo, label: Título, widget: string }
+                      - { name: texto, label: Texto curto, widget: string, required: false }
+              - name: checklist
+                label: Lista para conferir (com caixinhas)
+                widget: object
+                fields:
+                  - { name: itens, label: Itens, widget: list, field: { name: item, label: Item, widget: string } }
+              - name: tabela
+                label: Tabela (HTML)
+                widget: object
+                fields:
+                  - { name: html, label: "Tabela em HTML (para quem sabe editar)", widget: code, default_language: html, output_code_only: true }
+
+  - name: paginas
+    label: Novidades
+    files:
+      - name: novidades
+        label: Novidades do manual
+        file: conteudo/novidades.json
+        format: json
+        fields:
+          - { name: versao_conteudo, label: "Número da versão do conteúdo (mude a cada atualização importante: mostra o aviso “O manual foi atualizado”)", widget: string }
+          - { name: data, label: Data, widget: string }
+          - name: itens
+            label: Itens (o mais novo primeiro)
+            label_singular: novidade
+            widget: list
+            fields:
+              - { name: data, label: Data, widget: string }
+              - { name: titulo, label: Título, widget: string }
+              - { name: texto, label: Texto, widget: markdown }

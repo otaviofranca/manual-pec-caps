@@ -1,0 +1,76 @@
+{
+ "modulos": [
+  {
+   "id": "comece-por-aqui",
+   "ordem": 0,
+   "numero": "",
+   "titulo": "Comece por aqui",
+   "subtitulo": "Como ler o manual e como o PEC organiza o trabalho.",
+   "arquivo": "00-comece-por-aqui.json",
+   "secoes": 3
+  },
+  {
+   "id": "agenda",
+   "ordem": 1,
+   "numero": "1",
+   "titulo": "Agenda",
+   "subtitulo": "Marcar, conferir e mandar para a lista de atendimentos.",
+   "arquivo": "01-agenda.json",
+   "secoes": 16
+  },
+  {
+   "id": "atendimento-individual",
+   "ordem": 2,
+   "numero": "2",
+   "titulo": "Atendimento individual",
+   "subtitulo": "Da Lista de atendimentos até Finalizar: SOAP, passo a passo.",
+   "arquivo": "02-atendimento-individual.json",
+   "secoes": 14
+  },
+  {
+   "id": "atividade-coletiva",
+   "ordem": 3,
+   "numero": "3",
+   "titulo": "Atividade coletiva",
+   "subtitulo": "Como registrar grupos e oficinas no PEC.",
+   "arquivo": "03-atividade-coletiva.json",
+   "secoes": 9
+  },
+  {
+   "id": "adaptacoes",
+   "ordem": 4,
+   "numero": "4",
+   "titulo": "Adaptações do PEC para o CAPS",
+   "subtitulo": "Como usar campos do PEC para o que o CAPS precisa registrar.",
+   "arquivo": "04-adaptacoes.json",
+   "secoes": 7
+  },
+  {
+   "id": "registro-tardio",
+   "ordem": 5,
+   "numero": "5",
+   "titulo": "Registro tardio",
+   "subtitulo": "Quando não foi possível registrar no dia certo.",
+   "arquivo": "05-registro-tardio.json",
+   "secoes": 5
+  },
+  {
+   "id": "procedimentos",
+   "ordem": 6,
+   "numero": "6",
+   "titulo": "Procedimentos e profissionais habilitados",
+   "subtitulo": "O que o CAPS pode registrar, e quem pode registrar cada procedimento.",
+   "arquivo": "06-procedimentos.json",
+   "secoes": 7
+  },
+  {
+   "id": "extensoes",
+   "ordem": 7,
+   "numero": "7",
+   "titulo": "Extensões do navegador",
+   "subtitulo": "Duas ajudas que ficam dentro do PEC: o Assistente SIGTAP e o Acolhimento Inicial.",
+   "arquivo": "07-extensoes.json",
+   "secoes": 17
+  }
+ ]
+}

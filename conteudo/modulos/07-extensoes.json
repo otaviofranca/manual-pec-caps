@@ -1,0 +1,765 @@
+{
+  "id": "extensoes",
+  "ordem": 7,
+  "numero": "7",
+  "titulo": "Extensões do navegador",
+  "subtitulo": "Duas ajudas que ficam dentro do PEC: o Assistente SIGTAP e o Acolhimento Inicial.",
+  "secoes": [
+    {
+      "id": "ex-0",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "O que são as extensões",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Extensões são pequenos programas que se instalam no navegador (Google Chrome) e aparecem em cima do PEC. O CAPS usa duas. As duas só funcionam no endereço **esus.teresina.pi.gov.br**, não pedem permissões, **não enviam nada pela internet** e não guardam dados de pessoas."
+        },
+        {
+          "tipo": "cartoes",
+          "itens": [
+            {
+              "numero": "1",
+              "titulo": "Assistente SIGTAP",
+              "texto": "Robozinho azul no canto da tela. Coloca os códigos SIGTAP do CAPS em “Procedimentos administrativos (SIGTAP)”."
+            },
+            {
+              "numero": "2",
+              "titulo": "Acolhimento Inicial",
+              "texto": "Botão roxo abaixo do Subjetivo. Ficha de uso de substâncias e de apostas que preenche a Avaliação, o CIAP 2 e a Finalização."
+            },
+            {
+              "numero": "3",
+              "titulo": "Você decide",
+              "texto": "As duas são apoio ao registro. Revise o que elas escreveram e finalize o atendimento no PEC."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Não aparecem sozinhas",
+          "corpo": "Se você não vê o robozinho nem o botão roxo, a extensão ainda não foi instalada neste computador, ou o Chrome precisa recarregar a página (tecla **F5**). Siga a instalação logo abaixo."
+        }
+      ]
+    },
+    {
+      "id": "ex-i",
+      "tipo": "passo",
+      "numero": "+",
+      "rotulo": "Antes de usar",
+      "titulo": "Instale as extensões no Chrome",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Só é preciso fazer **uma vez em cada computador**. Quem prepara as pastas das extensões é a equipe de apoio ao PEC. Use o **Acolhimento Inicial na versão 2.6.1** ou mais nova: é ela que tem o campo de jogos de apostas."
+        },
+        {
+          "tipo": "texto",
+          "corpo": "1. **Guarde a pasta.** Descompacte o arquivo da extensão numa pasta, por exemplo em Documentos. **Não apague a pasta depois:** o Chrome lê a extensão direto dela.\n2. **Abra as extensões.** No Chrome, cole **chrome://extensions** na barra de endereço.\n3. **Modo do desenvolvedor.** Ligue a chave no canto de cima, à direita.\n4. **Carregar sem compactação.** Clique no botão e escolha a pasta que tem o arquivo **manifest.json**.\n5. **Recarregue o PEC.** Abra o PEC (ou aperte F5). O robozinho e o botão roxo aparecem na aba SOAP."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "Atualizar uma versão antiga",
+          "corpo": "- Em **chrome://extensions**, remova a versão antiga.\n- Extraia a pasta nova no mesmo lugar e clique em **Carregar sem compactação** de novo.\n- Aperte F5 no PEC antes de usar."
+        }
+      ]
+    },
+    {
+      "id": "ex-s1",
+      "tipo": "passo",
+      "numero": "A",
+      "rotulo": "Extensão 1",
+      "titulo": "Assistente SIGTAP: o robozinho dos códigos",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Ele preenche o campo **“Procedimentos administrativos (SIGTAP)”**, que fica na **Finalização do atendimento** do SOAP. Cada toque num procedimento coloca o código no PEC; tocar de novo tira."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/ext3_sigtap_botao.webp",
+          "alt": "Aba SOAP do PEC com o robozinho azul no canto de baixo à direita.",
+          "legenda": "Figura E1. O robozinho aparece no canto da tela, nas telas do atendimento.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 96.0,
+              "y": 81.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Robozinho.** Clique para abrir o assistente."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-s2",
+      "tipo": "passo",
+      "numero": "1",
+      "rotulo": "Passo 1",
+      "titulo": "Abra o assistente e diga o tipo de atendimento",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Abra o atendimento na aba **SOAP**, clique no robozinho e escolha **Individual** ou **Em grupo**. Só o atendimento individual (03.01.08.020-8) aparece em “Individual”, e só o atendimento em grupo (03.01.08.021-6) aparece em “Em grupo”."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/ext3_sigtap_inicio.webp",
+          "alt": "Painel do Assistente SIGTAP aberto, com as opções Individual e Em grupo.",
+          "legenda": "Figura E2. Painel do assistente na primeira tela.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 89.0,
+              "y": 12.0
+            },
+            {
+              "n": 2,
+              "x": 84.0,
+              "y": 40.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Botões do alto.** ⚙ mostra um diagnóstico do campo, ⇆ muda o painel de lado e ✕ fecha."
+            },
+            {
+              "n": 2,
+              "texto": "**Individual ou Em grupo.** Escolha o que combina com o atendimento."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-s3",
+      "tipo": "passo",
+      "numero": "2",
+      "rotulo": "Passo 2",
+      "titulo": "Toque nos procedimentos realizados",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Procure pelo nome ou pelo código e toque no procedimento. Se o PEC já tinha um código no campo, ele já vem marcado."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/ext3_sigtap_lista.webp",
+          "alt": "Lista de procedimentos do assistente, com campo de busca e os primeiros itens.",
+          "legenda": "Figura E3. Lista de procedimentos para marcar.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 85.0,
+              "y": 32.0
+            },
+            {
+              "n": 2,
+              "x": 76.0,
+              "y": 50.0
+            },
+            {
+              "n": 3,
+              "x": 85.0,
+              "y": 54.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Busca.** Digite parte do nome ou o código."
+            },
+            {
+              "n": 2,
+              "texto": "**Item.** Toque para marcar ou desmarcar. Mostra o código e o grupo (BPA-I, BPA-C ou RAAS)."
+            },
+            {
+              "n": 3,
+              "texto": "**ⓘ.** Explica quando usar aquele código no CAPS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-s4",
+      "tipo": "passo",
+      "numero": "3",
+      "rotulo": "Passo 3",
+      "titulo": "Veja o código no campo SIGTAP",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Ao tocar, o assistente escreve o código no PEC. O item fica **verde** no painel e o procedimento aparece na lista do campo **Procedimentos administrativos (SIGTAP)**, com o nome completo e o código."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/ext3_sigtap_campo.webp",
+          "alt": "Painel do assistente à esquerda com Atendimento individual marcado em verde e, à direita, o campo Procedimentos administrativos (SIGTAP) com a linha Atendimento individual de paciente em Centro de Atenção Psicossocial 0301080208.",
+          "legenda": "Figura E4. Atendimento individual (03.01.08.020-8) inserido pelo assistente no campo SIGTAP.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 21.0,
+              "y": 45.0
+            },
+            {
+              "n": 2,
+              "x": 62.0,
+              "y": 73.0
+            },
+            {
+              "n": 3,
+              "x": 30.0,
+              "y": 80.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Item verde.** O procedimento foi marcado."
+            },
+            {
+              "n": 2,
+              "texto": "**Campo SIGTAP preenchido.** O PEC mostra “ATENDIMENTO INDIVIDUAL DE PACIENTE EM CENTRO DE ATENÇÃO PSICOSSOCIAL - 0301080208”. A lixeira ao lado tira o código."
+            },
+            {
+              "n": 3,
+              "texto": "**Concluir.** Mostra quantos itens estão marcados."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-s5",
+      "tipo": "passo",
+      "numero": "4",
+      "rotulo": "Passo 4",
+      "titulo": "Clique em Concluir",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "O assistente confere o campo do PEC. Se todos os códigos entraram, aparece a tela de parabéns. Se algum não entrou, ele diz qual foi e oferece **Tentar de novo**."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/ext3_sigtap_parabens.webp",
+          "alt": "Painel do assistente com a mensagem Parabéns, 1 código inserido no SIGTAP, ao lado do campo SIGTAP preenchido.",
+          "legenda": "Figura E5. Tela de parabéns depois de conferir o campo.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 26.0,
+              "y": 55.0
+            },
+            {
+              "n": 2,
+              "x": 62.0,
+              "y": 73.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Parabéns.** Mostra quantos códigos entraram e quais."
+            },
+            {
+              "n": 2,
+              "texto": "**Campo do PEC.** O código continua lá. Agora é só revisar e finalizar o atendimento."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Se aparecer “Nenhum resultado encontrado”",
+          "corpo": "O PEC **não oferece aquele procedimento para o seu perfil profissional** ou para a unidade. Não é erro da extensão. Veja no Módulo 6 quem pode registrar cada procedimento. No nosso teste, com o perfil de médico da Estratégia Saúde da Família, **Práticas corporais** voltou assim."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "Em grupo",
+          "corpo": "O assistente só preenche o SIGTAP do SOAP. O grupo continua registrado nos dois lugares: **Atividade coletiva** (Módulo 3) e **SOAP de cada participante**."
+        }
+      ]
+    },
+    {
+      "id": "ex-a1",
+      "tipo": "passo",
+      "numero": "B",
+      "rotulo": "Extensão 2",
+      "titulo": "Acolhimento Inicial: ficha de substâncias e apostas",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Aparece como um **botão roxo logo abaixo do campo Subjetivo**, ao lado do contador de caracteres. Ele abre a ficha de identificação de transtorno por uso de substâncias (11 critérios) e, no fim, o campo de **jogos de apostas**. Ao finalizar, preenche sozinho a Avaliação, o CIAP 2 e a Finalização. **Não usa SIGTAP.**"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/ext3_ac_botao_real.webp",
+          "alt": "SOAP do PEC com o Subjetivo escrito e o botão roxo Acolhimento Inicial logo abaixo do campo.",
+          "legenda": "Figura E6. Botão roxo abaixo do Subjetivo, no PEC.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 43.0,
+              "y": 49.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Acolhimento Inicial.** Clique para abrir a ficha. O botão acompanha o Subjetivo ao rolar a página e some nas outras abas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-a2",
+      "tipo": "passo",
+      "numero": "1",
+      "rotulo": "Passo 1",
+      "titulo": "Marque as substâncias e responda os critérios",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Marque as **substâncias** que a pessoa refere usar. Depois responda **Sim** ou **Não** em cada um dos 11 critérios. Ao marcar Sim, as substâncias já marcadas vêm selecionadas; desmarque a que não vale para aquele critério."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/ext3_ac_form_real.webp",
+          "alt": "Ficha Acolhimento Inicial aberta no PEC, com Derivados do tabaco e Álcool marcados e o critério 1 respondido como Sim.",
+          "legenda": "Figura E7. Início da ficha, aberta por cima do PEC.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 60.0,
+              "y": 17.0
+            },
+            {
+              "n": 2,
+              "x": 27.0,
+              "y": 69.0
+            },
+            {
+              "n": 3,
+              "x": 85.0,
+              "y": 85.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Substâncias.** São 10 da tabela da ficha mais “Outras” (escreva qual)."
+            },
+            {
+              "n": 2,
+              "texto": "**Critério.** Marque Sim ou Não. As substâncias do critério só ficam ativas com Sim."
+            },
+            {
+              "n": 3,
+              "texto": "**Finalizar.** Use só no fim, depois de revisar a ficha inteira."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-a3",
+      "tipo": "passo",
+      "numero": "2",
+      "rotulo": "Passo 2",
+      "titulo": "Confira a gravidade e os CIAP 2",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "A ficha conta os critérios “Sim” de cada substância: **leve** de 2 a 3, **moderada** de 4 a 5, **grave** de 6 ou mais."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/ext3_ac_grav_real.webp",
+          "alt": "Quadro de gravidade: Derivados do tabaco com 3 critérios, leve, P17; Álcool com 6 critérios, grave, P15; e o aviso dos CIAP 2 que serão inseridos.",
+          "legenda": "Figura E8. Gravidade por substância e CIAP 2 automáticos.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 80.0,
+              "y": 37.0
+            },
+            {
+              "n": 2,
+              "x": 85.0,
+              "y": 50.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Tabela de gravidade.** Substância, número de critérios, nível e CIAP 2."
+            },
+            {
+              "n": 2,
+              "texto": "**CIAP 2 automáticos.** P17 (tabaco), P15 (álcool), P18 (hipnóticos), P19 (demais drogas). Z29 (problema social) entra se um critério de prejuízo social (5, 6 ou 7) for Sim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-a4",
+      "tipo": "passo",
+      "numero": "3",
+      "rotulo": "Passo 3",
+      "titulo": "No fim da ficha: jogos de apostas",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "O último quadro é **Jogos de apostas**. Marque **“A pessoa tem vício em apostas”** quando ela referir apostas que viraram problema (bets, cassino on-line, jogo do bicho, loterias etc.)."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/ext3_ac_apostas_real.webp",
+          "alt": "Fim da ficha com o quadro Jogos de apostas marcado e o aviso de CIAP 2 incluindo P99, Outras perturbações psicológicas.",
+          "legenda": "Figura E9. Campo de apostas marcado: o P99 entra junto com os outros CIAP 2.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 36.0,
+              "y": 79.0
+            },
+            {
+              "n": 2,
+              "x": 90.0,
+              "y": 24.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**A pessoa tem vício em apostas.** Ao marcar, o CIAP 2 **P99** entra junto com os outros, e a Avaliação ganha a linha “Jogos de apostas: (X) sim”."
+            },
+            {
+              "n": 2,
+              "texto": "**CIAP 2 que serão inseridos.** Agora mostra também o P99 (Outras perturbações psicológicas)."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "Por que P99?",
+          "corpo": "A CIAP 2 não tem um código próprio para jogo de apostas. A Linha de Cuidado do Ministério da Saúde para pessoas com problemas relacionados a jogos de apostas recomenda usar o **P99 – Outras perturbações psicológicas** quando o problema principal é o jogo. Se a pessoa só aposta, sem uso de substâncias, dá para finalizar a ficha só com esse campo marcado."
+        }
+      ]
+    },
+    {
+      "id": "ex-a5",
+      "tipo": "passo",
+      "numero": "4",
+      "rotulo": "Passo 4",
+      "titulo": "Finalizar e conferir o resultado",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Clique em **Finalizar**. A extensão coloca os CIAP 2 em “Problemas e/ou condições avaliados”, marca os campos da Finalização e, por último, escreve a tabela na Avaliação. Cada linha da tela final diz o que deu certo."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/ext3_ac_result_real.webp",
+          "alt": "Tela final da extensão com P15, P17, Z29 e P99 inseridos, os campos da Finalização preenchidos e a tabela inserida na Avaliação, todos com sinal verde.",
+          "legenda": "Figura E10. Resultado do preenchimento no PEC (versão 2.6.1).",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 81.0,
+              "y": 37.0
+            },
+            {
+              "n": 2,
+              "x": 81.0,
+              "y": 58.0
+            },
+            {
+              "n": 3,
+              "x": 81.0,
+              "y": 72.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**CIAP 2 inseridos.** P15, P17, Z29 e P99, um em cada linha."
+            },
+            {
+              "n": 2,
+              "texto": "**Finalização.** Tipo de atendimento (Consulta no dia), Forma de participação (Presencial), Conduta (Retorno para consulta programada / cuidado continuado) e Desfecho (**Liberar cidadão**)."
+            },
+            {
+              "n": 3,
+              "texto": "**Avaliação.** A tabela de gravidade, os critérios e a linha de apostas foram escritos."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "No registro tardio",
+          "corpo": "A tela de **Registro tardio de atendimento** não tem o bloco Desfecho. Nesse caso a extensão só informa “Desfecho: não aparece nesta tela” e não mostra erro."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Revise antes de finalizar",
+          "corpo": "A extensão **não** clica em “Finalizar atendimento individual”. Confira o SOAP inteiro (próxima página) e finalize você mesmo. A avaliação clínica e o diagnóstico são sempre do profissional."
+        }
+      ]
+    },
+    {
+      "id": "ex-soap",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Como fica o SOAP depois das duas extensões",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Atendimento de teste feito no PEC com as duas extensões. O Subjetivo, o Objetivo e o Plano foram escritos pelo profissional; a Avaliação, os CIAP 2, a Finalização e o código SIGTAP vieram das extensões. Atendimento aberto pela Lista de atendimentos, com o login de um profissional do CAPS. A tela foi dividida em quatro partes, de cima para baixo."
+        }
+      ]
+    },
+    {
+      "id": "ex-soap1",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Parte 1 · Subjetivo e Objetivo",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "### Parte 1 · Subjetivo e Objetivo"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/ext3_soap_1.webp",
+          "alt": "Aba SOAP com Subjetivo e Objetivo escritos e o botão Acolhimento Inicial abaixo do Subjetivo.",
+          "legenda": "Figura S1. Subjetivo e Objetivo.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 93.0,
+              "y": 20.0
+            },
+            {
+              "n": 2,
+              "x": 38.0,
+              "y": 27.0
+            },
+            {
+              "n": 3,
+              "x": 93.0,
+              "y": 43.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Subjetivo.** Escrito pelo profissional."
+            },
+            {
+              "n": 2,
+              "texto": "**Botão Acolhimento Inicial.** Abre a ficha da extensão 2."
+            },
+            {
+              "n": 3,
+              "texto": "**Objetivo.** Escrito pelo profissional."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-soap2",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Parte 2 · Avaliação e problemas avaliados",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "### Parte 2 · Avaliação e problemas avaliados"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/ext3_soap_2.webp",
+          "alt": "Avaliação com a tabela de gravidade, os critérios e a linha de jogos de apostas; abaixo, a lista de problemas com P15, P17, Z29 e P99.",
+          "legenda": "Figura S2. Avaliação e Problemas e/ou condições avaliados.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 96.0,
+              "y": 10.0
+            },
+            {
+              "n": 2,
+              "x": 96.0,
+              "y": 56.0
+            },
+            {
+              "n": 3,
+              "x": 96.0,
+              "y": 93.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Tabela de gravidade.** Escrita pela extensão 2, com (X) no nível de cada substância."
+            },
+            {
+              "n": 2,
+              "texto": "**Linha de apostas.** “Jogos de apostas: (X) sim – vício em apostas referido (CIAP 2 P99 – Outras perturbações psicológicas).”"
+            },
+            {
+              "n": 3,
+              "texto": "**Problemas avaliados.** P15, P17, Z29 e P99, inseridos pela extensão 2. O aviso vermelho acima da lista (“Pelo menos um dos campos…”) é do PEC: aparece com os campos de busca vazios, depois que os problemas já foram adicionados."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-soap3",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Parte 3 · Plano",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "### Parte 3 · Plano"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/ext3_soap_3.webp",
+          "alt": "Plano escrito pelo profissional e o bloco de intervenções e prescrições.",
+          "legenda": "Figura S3. Plano. O nome na prescrição antiga foi coberto.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 96.0,
+              "y": 29.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Plano.** Escrito pelo profissional."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-soap4",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Parte 4 · Finalização do atendimento",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "### Parte 4 · Finalização do atendimento"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/ext3_soap_4.webp",
+          "alt": "Finalização com Consulta no dia, cidadão participou presencialmente, SIGTAP com o atendimento individual do CAPS e a conduta de retorno para consulta programada marcada.",
+          "legenda": "Figura S4. Finalização do atendimento.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 32.0,
+              "y": 8.0
+            },
+            {
+              "n": 2,
+              "x": 50.0,
+              "y": 11.0
+            },
+            {
+              "n": 3,
+              "x": 96.0,
+              "y": 42.0
+            },
+            {
+              "n": 4,
+              "x": 71.0,
+              "y": 62.0
+            },
+            {
+              "n": 5,
+              "x": 24.0,
+              "y": 74.0
+            },
+            {
+              "n": 6,
+              "x": 84.0,
+              "y": 96.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Tipo de atendimento.** Consulta no dia, marcado pela extensão 2."
+            },
+            {
+              "n": 2,
+              "texto": "**Cidadão participou · Presencial.** Marcado pela extensão 2."
+            },
+            {
+              "n": 3,
+              "texto": "**Procedimentos administrativos (SIGTAP).** 0301080232 (Acolhimento inicial por Centro de Atenção Psicossocial), colocado pela extensão 1. Logo abaixo, o PEC acrescentou sozinho **0301010030 – Consulta de profissionais de nível superior na atenção primária (exceto médico)**, marcado “Adicionado automaticamente”."
+            },
+            {
+              "n": 4,
+              "texto": "**Conduta.** Retorno para consulta programada / cuidado continuado, marcado pela extensão 2."
+            },
+            {
+              "n": 5,
+              "texto": "**Desfecho.** Liberar cidadão."
+            },
+            {
+              "n": 6,
+              "texto": "**Finalizar atendimento individual.** Só você clica, depois de revisar tudo."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

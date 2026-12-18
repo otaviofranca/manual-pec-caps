@@ -1,0 +1,656 @@
+{
+  "id": "atividade-coletiva",
+  "ordem": 3,
+  "numero": "3",
+  "titulo": "Atividade coletiva",
+  "subtitulo": "Como registrar grupos e oficinas no PEC.",
+  "secoes": [
+    {
+      "id": "c-antes",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Antes de começar",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Use a atividade coletiva para registrar grupos e oficinas, com todos os participantes de uma vez."
+        },
+        {
+          "tipo": "cartoes",
+          "itens": [
+            {
+              "numero": "1",
+              "titulo": "Um registro por atividade",
+              "texto": "Registre a atividade uma vez e marque quem participou."
+            },
+            {
+              "numero": "2",
+              "titulo": "Nem tudo é obrigatório",
+              "texto": "Nem todos os campos precisam ser preenchidos. Preencha os que se aplicam ao grupo."
+            },
+            {
+              "numero": "3",
+              "titulo": "Registre todo grupo",
+              "texto": "Todo procedimento coletivo é registrado como **Atendimento em grupo**, **mesmo sem código SIGTAP**. Esses registros melhoram a qualidade dos dados."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "tipo": "passo",
+      "numero": "1",
+      "rotulo": "Passo 1",
+      "titulo": "Abra a Atividade coletiva em saúde",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Esta tela mostra as atividades já registradas. Para criar uma nova, clique no botão azul **Registrar atividade em saúde**."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/coletiva_fig1_lista_coletiva.webp",
+          "alt": "Tela Atividade coletiva em saúde, com o botão Registrar atividade em saúde, a fonte dos registros, a busca, os filtros e a tabela de atividades com data, tipo, número de participantes e responsável.",
+          "legenda": "Figura 1. Atividade coletiva em saúde.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 30.1,
+              "y": 20.6
+            },
+            {
+              "n": 2,
+              "x": 53.6,
+              "y": 36.4
+            },
+            {
+              "n": 3,
+              "x": 38.3,
+              "y": 42.8
+            },
+            {
+              "n": 4,
+              "x": 59.1,
+              "y": 42.8
+            },
+            {
+              "n": 5,
+              "x": 74.2,
+              "y": 38.5
+            },
+            {
+              "n": 6,
+              "x": 90.6,
+              "y": 38.2
+            },
+            {
+              "n": 7,
+              "x": 24.2,
+              "y": 50.2
+            },
+            {
+              "n": 8,
+              "x": 69.8,
+              "y": 55.5
+            },
+            {
+              "n": 9,
+              "x": 75.6,
+              "y": 67.2
+            },
+            {
+              "n": 10,
+              "x": 80.4,
+              "y": 73.3
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Registrar atividade em saúde.** Clique aqui para começar um novo registro."
+            },
+            {
+              "n": 2,
+              "texto": "**Fonte dos registros.** “Atividade coletiva” mostra o que foi registrado no PEC. “Outras fontes” mostra o que veio do CDS, do app e-SUS Atividade Coletiva ou de sistemas de terceiros."
+            },
+            {
+              "n": 3,
+              "texto": "**Busca.** Digite o nome, o CPF ou o CNS do responsável."
+            },
+            {
+              "n": 4,
+              "texto": "**Ver somente os meus registros.** Ligue a chave para mostrar só o que você registrou."
+            },
+            {
+              "n": 5,
+              "texto": "**Ordenar por.** Aqui está “Data de atividade decrescente”: as atividades mais novas ficam em cima."
+            },
+            {
+              "n": 6,
+              "texto": "**Filtros.** Use para achar atividades por critérios."
+            },
+            {
+              "n": 7,
+              "texto": "**Sem filtros ativos.** Quer dizer que a lista está completa, sem nenhum filtro ligado."
+            },
+            {
+              "n": 8,
+              "texto": "**Colunas.** Data da atividade, tipo de atividade, número de participantes e responsável."
+            },
+            {
+              "n": 9,
+              "texto": "**Uma atividade por linha.** Neste exemplo aparecem os tipos “Educação em saúde”, “Atendimento em grupo” e “Avaliação / Procedimento coletivo”."
+            },
+            {
+              "n": 10,
+              "texto": "**Ícones no fim da linha.** Lápis, lixeira e lupa. Passe o mouse sobre cada um para ver o nome antes de clicar. Cuidado com a lixeira."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "passo",
+      "numero": "2",
+      "rotulo": "Passo 2",
+      "titulo": "Quem registra, quando e onde",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Ao clicar em **Registrar atividade em saúde**, abre o formulário. A primeira parte mostra quem registra e quando a atividade aconteceu. Os campos com **asterisco vermelho (\\*)** são obrigatórios. Os outros podem ficar em branco."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/coletiva_cA.webp",
+          "alt": "Parte de cima do formulário Registro de atividade coletiva em saúde: responsabilidade de registro, data, turno, número de participantes, programa saúde na escola e local da atividade.",
+          "legenda": "Figura 2. Início do formulário.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 61.8,
+              "y": 25.5
+            },
+            {
+              "n": 2,
+              "x": 61.8,
+              "y": 41.4
+            },
+            {
+              "n": 3,
+              "x": 19.5,
+              "y": 53.4
+            },
+            {
+              "n": 4,
+              "x": 31.3,
+              "y": 53.4
+            },
+            {
+              "n": 5,
+              "x": 49.1,
+              "y": 53.4
+            },
+            {
+              "n": 6,
+              "x": 67.7,
+              "y": 53.4
+            },
+            {
+              "n": 7,
+              "x": 20.3,
+              "y": 73.2
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Responsabilidade de registro.** Mostra o profissional responsável, com cargo (CBO), equipe e unidade de saúde. Aqui aparece o profissional que está com o login aberto."
+            },
+            {
+              "n": 2,
+              "texto": "**Alterar responsável.** Use se outra pessoa foi a responsável pela atividade."
+            },
+            {
+              "n": 3,
+              "texto": "**Data da atividade \\*.** Escreva a data ou clique no calendário."
+            },
+            {
+              "n": 4,
+              "texto": "**Turno \\*.** Escolha o turno. Aqui está “Manhã”."
+            },
+            {
+              "n": 5,
+              "texto": "**Nº de participantes \\*.** Quantas pessoas participaram. Aqui está 12."
+            },
+            {
+              "n": 6,
+              "texto": "**Programa saúde na escola.** Marque “Educação” ou “Saúde” só se a atividade fizer parte desse programa. Aqui ficou sem marcar."
+            },
+            {
+              "n": 7,
+              "texto": "**Local da atividade.** Tem três campos: INEP, CNES e Outro. Aqui ficaram em branco. Em “Outro” você pode escrever o local."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Nem todos os campos precisam ser preenchidos",
+          "corpo": "Preencha os campos com asterisco e os que se aplicam ao grupo. Os demais podem ficar em branco."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "passo",
+      "numero": "3",
+      "rotulo": "Passo 3",
+      "titulo": "Grupos e profissionais envolvidos",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Estas duas partes são opcionais. Neste exemplo, o campo de grupos ficou em branco e um profissional foi adicionado."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/coletiva_cB.webp",
+          "alt": "Partes Grupos e Profissionais envolvidos do formulário, com a busca de grupo, o botão Adicionar grupo, a busca de profissional e a tabela com um profissional.",
+          "legenda": "Figura 3. Grupos e Profissionais envolvidos.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 3.8,
+              "y": 15.3
+            },
+            {
+              "n": 2,
+              "x": 45.7,
+              "y": 32.8
+            },
+            {
+              "n": 3,
+              "x": 65.2,
+              "y": 32.8
+            },
+            {
+              "n": 4,
+              "x": 44.9,
+              "y": 66.7
+            },
+            {
+              "n": 5,
+              "x": 62.7,
+              "y": 66.7
+            },
+            {
+              "n": 6,
+              "x": 79.6,
+              "y": 84.5
+            },
+            {
+              "n": 7,
+              "x": 95.7,
+              "y": 84.5
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Texto de ajuda.** Se o grupo já existe, escolha ele para trazer os participantes de uma vez. Mudar a lista neste registro não muda o grupo original. Essa opção só existe na criação da atividade. Depois de salva, só dá para ajustar os participantes um a um."
+            },
+            {
+              "n": 2,
+              "texto": "**Grupos de atividade coletiva.** Busque o grupo pelo nome."
+            },
+            {
+              "n": 3,
+              "texto": "**Adicionar grupo.** Clique para trazer os participantes do grupo."
+            },
+            {
+              "n": 4,
+              "texto": "**Profissional.** Busque por nome, CPF ou CNS."
+            },
+            {
+              "n": 5,
+              "texto": "**Adicionar.** Coloca o profissional na tabela."
+            },
+            {
+              "n": 6,
+              "texto": "**Tabela.** Mostra nome, cargo (CBO) e equipe (INE) de quem participou da condução. Aqui há 1 resultado."
+            },
+            {
+              "n": 7,
+              "texto": "**Lixeira.** Tira o profissional da tabela."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "passo",
+      "numero": "4",
+      "rotulo": "Passo 4",
+      "titulo": "Dados da atividade",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Esta é a parte principal. Aqui você diz que tipo de atividade foi, para quem, sobre o quê, e escreve as anotações."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/coletiva_cC.webp",
+          "alt": "Bloco Dados da atividade preenchido: tipo da atividade, público-alvo, temas para a saúde, práticas em saúde, código do SIGTAP e anotações da atividade com texto.",
+          "legenda": "Figura 4. Dados da atividade. As duas escolhas fixas do CAPS estão dentro do contorno amarelo (números 4 e 5).",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 19.9,
+              "y": 10.7
+            },
+            {
+              "n": 2,
+              "x": 17.4,
+              "y": 21.7
+            },
+            {
+              "n": 3,
+              "x": 50.0,
+              "y": 21.7
+            },
+            {
+              "n": 4,
+              "x": 20.3,
+              "y": 44.0
+            },
+            {
+              "n": 5,
+              "x": 50.0,
+              "y": 44.0
+            },
+            {
+              "n": 6,
+              "x": 23.7,
+              "y": 57.3
+            },
+            {
+              "n": 7,
+              "x": 79.6,
+              "y": 96.0
+            }
+          ],
+          "destaques": [
+            {
+              "x": 7.4,
+              "y": 45.7,
+              "l": 27.7,
+              "a": 8.7
+            },
+            {
+              "x": 36.9,
+              "y": 45.7,
+              "l": 27.8,
+              "a": 6.3
+            }
+          ],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Tipo da atividade \\*.** Aqui está “Atendimento em grupo”."
+            },
+            {
+              "n": 2,
+              "texto": "**Público-alvo \\*.** Você pode escolher mais de um. Aqui: usuário de álcool e usuário de outras drogas."
+            },
+            {
+              "n": 3,
+              "texto": "**Temas para a saúde \\*.** Você pode escolher mais de um. Aqui: prevenção ao uso de álcool, tabaco e outras drogas; saúde mental; outros; agravos e doenças negligenciadas."
+            },
+            {
+              "n": 4,
+              "texto": "**Práticas em saúde.** Quando a atividade for uma prática corporal ou uma prática expressiva e comunicativa, escolha **“Outro procedimento coletivo”**. É essa opção que libera o Código do SIGTAP."
+            },
+            {
+              "n": 5,
+              "texto": "**Código do SIGTAP.** Só dois procedimentos estão liberados: **Práticas expressivas e comunicativas nos Centros de Atenção Psicossocial (CAPS)** e **Práticas corporais nos Centros de Atenção Psicossocial (CAPS)**. Aqui foi escolhido o primeiro. Se a atividade não for nenhuma dessas duas, deixe o código em branco e registre a atividade mesmo assim."
+            },
+            {
+              "n": 6,
+              "texto": "**Anotações da atividade.** Caixa de texto com barra de formatação (negrito, itálico, sublinhado, tachado e citação). Veja o texto de exemplo abaixo."
+            },
+            {
+              "n": 7,
+              "texto": "**Contador de caracteres.** Aqui aparece 699/4000: o texto pode ter até 4000 caracteres."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "Texto de exemplo para “Anotações da atividade”",
+          "corpo": "**O que foi feito:** Início com acolhimento e uma roda de conversa sobre como cada um passou a semana. Depois, os participantes fizeram desenhos com o tema “o que me dá força para continuar o tratamento”. No final, quem quis mostrou o desenho e falou sobre ele para o grupo.\n\n**Como foi o grupo:** Boa participação. A maioria conversou e interagiu. Os participantes falaram sobre família, trabalho e os desafios do dia a dia sem usar álcool e outras drogas. O grupo respeitou o tempo de fala de cada um.\n\n**Pontos de atenção:** Dois participantes pediram conversa individual com o técnico de referência depois da atividade. Combinado que a equipe vai procurá-los esta semana.\n\n**Próximo encontro:** 10/12, mesmo horário."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Registre mesmo sem SIGTAP",
+          "corpo": "Todo procedimento coletivo deve ser registrado aqui, com Tipo da atividade **Atendimento em grupo**, mesmo quando não há código SIGTAP para ele. O registro é usado para melhorar a qualidade dos dados do CAPS."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Cuidado",
+          "corpo": "- Organize o texto em partes curtas, como no exemplo.\n- Escolha o procedimento SIGTAP que combina com o que foi feito. Oficina de desenho e conversa são práticas expressivas e comunicativas. Caminhada e alongamento são práticas corporais."
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "passo",
+      "numero": "5",
+      "rotulo": "Passo 5",
+      "titulo": "Participantes",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Busque cada pessoa que participou e coloque na tabela. O campo da pessoa é obrigatório (\\*)."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/coletiva_cD.webp",
+          "alt": "Bloco Participantes: busca de cidadão, chave para adicionar cidadão sem cadastro, botão Adicionar e tabela com cinco participantes, com colunas de peso, altura, IMC, avaliação alterada e lixeira. Os números de CPF estão cobertos.",
+          "legenda": "Figura 5. Participantes. Os números de CPF foram cobertos neste guia.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 42.3,
+              "y": 11.6
+            },
+            {
+              "n": 2,
+              "x": 40.6,
+              "y": 20.0
+            },
+            {
+              "n": 3,
+              "x": 80.4,
+              "y": 23.8
+            },
+            {
+              "n": 4,
+              "x": 61.0,
+              "y": 29.8
+            },
+            {
+              "n": 5,
+              "x": 3.8,
+              "y": 40.8
+            },
+            {
+              "n": 6,
+              "x": 84.7,
+              "y": 37.7
+            },
+            {
+              "n": 7,
+              "x": 96.1,
+              "y": 39.5
+            },
+            {
+              "n": 8,
+              "x": 20.3,
+              "y": 96.2
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Cidadão \\*.** Busque a pessoa por nome, CPF ou CNS e escolha na lista."
+            },
+            {
+              "n": 2,
+              "texto": "**Adicionar cidadão sem cadastro na base local.** Ligue a chave só se a pessoa não tem cadastro no sistema."
+            },
+            {
+              "n": 3,
+              "texto": "**Adicionar.** Coloca a pessoa na tabela. Aqui ele está claro, porque nenhuma pessoa estava escolhida no campo."
+            },
+            {
+              "n": 4,
+              "texto": "**Colunas.** Nome, peso (kg), altura (cm), IMC e “Avaliação alterada”. Aqui peso e altura ficaram em branco e o IMC mostra um traço."
+            },
+            {
+              "n": 5,
+              "texto": "**Pessoas da lista.** Cada uma aparece com nome, idade e sexo (e o documento, coberto aqui)."
+            },
+            {
+              "n": 6,
+              "texto": "**Avaliação alterada.** Caixa para marcar quando a avaliação da pessoa estiver alterada. Aqui ficou sem marcar."
+            },
+            {
+              "n": 7,
+              "texto": "**Lixeira.** Tira a pessoa da lista."
+            },
+            {
+              "n": 8,
+              "texto": "**Resultados.** Aqui aparece “5 resultados”, as pessoas adicionadas."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "combinar",
+          "titulo": "A combinar com a coordenação",
+          "corpo": "Neste exemplo, o campo “Nº de participantes” diz 12 e a lista tem 5 pessoas. Combine se os dois números devem ser iguais e se todos precisam ser adicionados à lista."
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "tipo": "passo",
+      "numero": "6",
+      "rotulo": "Passo 6",
+      "titulo": "Salve a atividade",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Quando terminar, clique em **Salvar**."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/coletiva_cE.webp",
+          "alt": "Linha com os botões Cancelar e Salvar no fim do formulário.",
+          "legenda": "Figura 6. Botões do fim do formulário.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 75.4,
+              "y": 54.2
+            },
+            {
+              "n": 2,
+              "x": 91.0,
+              "y": 18.3
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Cancelar.** Sai sem guardar o que foi escrito."
+            },
+            {
+              "n": 2,
+              "texto": "**Salvar.** Guarda a atividade. Depois ela aparece na lista do Passo 1."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "faca",
+          "titulo": "Antes de salvar, confira",
+          "corpo": "- Data, turno e número de participantes.\n- Tipo da atividade, público-alvo e temas.\n- Tipo da atividade: “Atendimento em grupo”.\n- Práticas em saúde e Código do SIGTAP: só quando a atividade for uma das duas práticas liberadas. Sem código, registre mesmo assim.\n- As pessoas certas na lista de participantes."
+        }
+      ]
+    },
+    {
+      "id": "c-quem",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Quem pode registrar as práticas coletivas",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "As duas práticas liberadas no CAPS e as ocupações habilitadas, segundo a Tabela SIGTAP."
+        },
+        {
+          "tipo": "cartoes",
+          "itens": [
+            {
+              "numero": "",
+              "titulo": "Práticas corporais",
+              "texto": "03.01.08.027-5\n\nPsiquiatra, clínico, residente, psicólogo, enfermeiro, assistente social, terapeuta ocupacional, técnico de enfermagem e profissional de educação física."
+            },
+            {
+              "numero": "",
+              "titulo": "Práticas expressivas e comunicativas",
+              "texto": "03.01.08.028-3\n\nAs mesmas ocupações das práticas corporais, e também o **artesão**."
+            },
+            {
+              "numero": "",
+              "titulo": "Lembre",
+              "texto": "O código só aparece em “Código do SIGTAP” depois de escolher **Outro procedimento coletivo** em “Práticas em saúde”. Grupo sem código também é registrado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c-soap",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Depois do grupo: o SOAP de cada participante",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Além da Atividade coletiva, o atendimento em grupo é registrado no atendimento individual de cada participante. O SAME coloca os participantes na Lista de atendimentos a partir do MDA (veja o Módulo 1)."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "faca",
+          "titulo": "No SOAP do atendimento em grupo, só o Subjetivo",
+          "corpo": "- **Preencha só o Subjetivo:** escreva como a pessoa participou do grupo.\n- **Não precisa preencher** Objetivo, Avaliação e Plano.\n- Na Finalização, preencha os campos obrigatórios e, em **Procedimentos administrativos (SIGTAP)**, o procedimento do grupo."
+        }
+      ]
+    }
+  ]
+}

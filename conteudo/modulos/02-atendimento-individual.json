@@ -1,0 +1,1324 @@
+{
+  "id": "atendimento-individual",
+  "ordem": 2,
+  "numero": "2",
+  "titulo": "Atendimento individual",
+  "subtitulo": "Da Lista de atendimentos até Finalizar: SOAP, passo a passo.",
+  "secoes": [
+    {
+      "id": "m2i",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Antes de começar o atendimento individual",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "### 1. Cadastro do usuário: insira no SAME"
+        },
+        {
+          "tipo": "texto",
+          "corpo": "Todo usuário precisa estar cadastrado no PEC para ser atendido. O **SAME** pode adicionar o usuário na base local, mas deve **orientá-lo a atualizar o cadastro na UBS**. O profissional **não é responsável pelo cadastro**, mas tem **autonomia para realizar o atendimento**. O passo a passo para adicionar ou atualizar o cadastro está no fim do Módulo 1."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Oriente o usuário a procurar a UBS",
+          "corpo": "O cadastro completo é atualizado na UBS de referência do usuário. Explique as consequências de um cadastro desatualizado:\n\n- Endereço e telefone errados impedem que a equipe entre em contato e faça busca ativa.\n- O usuário pode ficar sem equipe de referência na UBS e na rede.\n- Os atendimentos podem ficar em cadastros duplicados, com o histórico separado.\n- Os registros podem não ser aceitos na produção (BPA e RAAS) quando os dados do cadastro estão incompletos.\n- O usuário pode **perder benefício social**."
+        },
+        {
+          "tipo": "texto",
+          "corpo": "### 2. O acolhimento vem antes do atendimento individual"
+        },
+        {
+          "tipo": "texto",
+          "corpo": "O primeiro atendimento de uma pessoa no CAPS é o **acolhimento inicial**. É a escuta da pessoa que chega, sozinha, encaminhada por outro serviço ou em crise: o que a trouxe, a história do uso de álcool e outras drogas, os riscos e a rede de apoio. No acolhimento, a equipe decide com a pessoa o cuidado: entrada no acompanhamento do CAPS ou encaminhamento para outro serviço."
+        },
+        {
+          "tipo": "cartoes",
+          "itens": [
+            {
+              "numero": "1",
+              "titulo": "Registre no atendimento individual",
+              "texto": "Abra a pessoa pela Lista de atendimentos e registre o acolhimento no SOAP, como mostra este módulo."
+            },
+            {
+              "numero": "2",
+              "titulo": "Use a ficha do acolhimento",
+              "texto": "A extensão **Acolhimento Inicial** (Módulo 7) preenche a ficha de uso de substâncias e de apostas."
+            },
+            {
+              "numero": "3",
+              "titulo": "Código do acolhimento",
+              "texto": "Em Procedimentos administrativos (SIGTAP), escolha **03.01.08.023-2 Acolhimento inicial por CAPS** (BPA-I). É um registro por usuário novo. Os atendimentos seguintes usam **03.01.08.020-8 Atendimento individual** (RAAS)."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "No CAPS não usamos o Pré-atendimento",
+          "corpo": "O registro é feito **direto no atendimento individual, no SOAP**. Na lista, use sempre o **ícone do meio** (Atender). O primeiro ícone abre a escuta inicial e deixa a pessoa bloqueada para o Atender."
+        }
+      ]
+    },
+    {
+      "id": "g-antes",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Antes de começar",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Três cuidados que valem para todo atendimento."
+        },
+        {
+          "tipo": "cartoes",
+          "itens": [
+            {
+              "numero": "1",
+              "titulo": "Entre com o seu login",
+              "texto": "O login é só seu. Não atenda usando o acesso de um colega."
+            },
+            {
+              "numero": "2",
+              "titulo": "Confira a pessoa",
+              "texto": "Olhe o nome e a idade no topo da tela antes de escrever."
+            },
+            {
+              "numero": "3",
+              "titulo": "Registre na hora",
+              "texto": "Escreva durante o atendimento ou logo depois, e termine clicando em Finalizar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g-soap",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "A tela tem quatro partes: S, O, A e P",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "No PEC cada parte tem uma cor. Use a cor para se achar na tela."
+        },
+        {
+          "tipo": "cartoes",
+          "itens": [
+            {
+              "numero": "S",
+              "titulo": "Subjetivo",
+              "texto": "O que a pessoa conta"
+            },
+            {
+              "numero": "O",
+              "titulo": "Objetivo",
+              "texto": "O que eu observo"
+            },
+            {
+              "numero": "A",
+              "titulo": "Avaliação",
+              "texto": "O que eu concluo"
+            },
+            {
+              "numero": "P",
+              "titulo": "Plano",
+              "texto": "O que vamos fazer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p00",
+      "tipo": "passo",
+      "numero": "I",
+      "rotulo": "Antes do Passo 1 · Etapa I",
+      "titulo": "Lista de atendimentos: onde tudo começa",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Esta é a tela que mostra as pessoas do dia. Daqui você abre o atendimento de cada uma."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/guia_fig00_lista.webp",
+          "alt": "Tela Lista de atendimentos do PEC, com o botão Adicionar cidadão, a busca, os filtros e quatro pessoas na lista, uma em atendimento e três aguardando.",
+          "legenda": "Figura 00. Lista de atendimentos. O botão Atender está dentro do contorno amarelo (número 11).",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 25.6,
+              "y": 22.5
+            },
+            {
+              "n": 2,
+              "x": 37.7,
+              "y": 34.8
+            },
+            {
+              "n": 3,
+              "x": 65.8,
+              "y": 34.8
+            },
+            {
+              "n": 4,
+              "x": 80.6,
+              "y": 28.4
+            },
+            {
+              "n": 5,
+              "x": 92.9,
+              "y": 28.4
+            },
+            {
+              "n": 6,
+              "x": 57.9,
+              "y": 41.4
+            },
+            {
+              "n": 7,
+              "x": 80.6,
+              "y": 41.4
+            },
+            {
+              "n": 8,
+              "x": 7.3,
+              "y": 55.4
+            },
+            {
+              "n": 9,
+              "x": 46.9,
+              "y": 52.8
+            },
+            {
+              "n": 10,
+              "x": 65.9,
+              "y": 54.5
+            },
+            {
+              "n": 11,
+              "x": 91.2,
+              "y": 93.4
+            },
+            {
+              "n": 12,
+              "x": 19.8,
+              "y": 93.4
+            }
+          ],
+          "destaques": [
+            {
+              "x": 89.7,
+              "y": 81.1,
+              "l": 3.2,
+              "a": 7.5
+            }
+          ],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Adicionar cidadão.** Use para colocar na lista uma pessoa que chegou sem estar agendada."
+            },
+            {
+              "n": 2,
+              "texto": "**Busca.** Digite o nome, o CPF ou a data de nascimento."
+            },
+            {
+              "n": 3,
+              "texto": "**Ver somente os meus atendimentos.** Ligue a chave para mostrar só as pessoas que são suas."
+            },
+            {
+              "n": 4,
+              "texto": "**Ordenar por.** Aqui está “Classificação de risco”. Muda a ordem das pessoas na lista."
+            },
+            {
+              "n": 5,
+              "texto": "**Filtros.** O número (4) diz quantos filtros estão ligados."
+            },
+            {
+              "n": 6,
+              "texto": "**Status e período.** Resumo dos filtros: aqui aparecem as pessoas “Aguardando atendimento”, “Em atendimento” e “Em escuta inicial”, de **hoje**."
+            },
+            {
+              "n": 7,
+              "texto": "**Voltar para padrão.** Desfaz os filtros e volta à lista normal."
+            },
+            {
+              "n": 8,
+              "texto": "**Horário, situação e faixa de cor.** A faixa roxa é a pessoa que já está **em atendimento**. A faixa verde é quem está **aguardando atendimento**."
+            },
+            {
+              "n": 9,
+              "texto": "**Nome e idade.** Confira o nome antes de abrir."
+            },
+            {
+              "n": 10,
+              "texto": "**Profissional.** Mostra quem está atendendo a pessoa."
+            },
+            {
+              "n": 11,
+              "texto": "**Botão Atender.** É o **ícone do meio** da linha (o desenho de duas pessoas). Clique nele para abrir o atendimento da pessoa. Todas as linhas têm esse ícone; o contorno amarelo mostra o da última linha."
+            },
+            {
+              "n": 12,
+              "texto": "**Resultados.** Quantas pessoas aparecem na lista com os filtros atuais."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0",
+      "tipo": "passo",
+      "numero": "II",
+      "rotulo": "Antes do Passo 1 · Etapa II",
+      "titulo": "Folha de rosto: o resumo da pessoa",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "A **Folha de rosto** é a primeira aba do prontuário. Ela mostra um resumo da pessoa. **Leia antes de começar a escrever.** Assim você sabe o que já foi feito e o que ficou combinado."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/guia_fig0_folha_rosto.webp",
+          "alt": "Aba Folha de rosto do PEC, com os dados da pessoa cobertos, a escuta inicial, os últimos contatos, a lista de problemas e condições, a vacinação, os lembretes e os antecedentes.",
+          "legenda": "Figura 0. Folha de rosto. Nome, CPF e outros dados da pessoa foram cobertos neste guia.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 43.9,
+              "y": 9.5
+            },
+            {
+              "n": 2,
+              "x": 65.2,
+              "y": 19.3
+            },
+            {
+              "n": 3,
+              "x": 36.6,
+              "y": 27.0
+            },
+            {
+              "n": 4,
+              "x": 21.2,
+              "y": 42.2
+            },
+            {
+              "n": 5,
+              "x": 46.3,
+              "y": 48.3
+            },
+            {
+              "n": 6,
+              "x": 95.3,
+              "y": 43.3
+            },
+            {
+              "n": 7,
+              "x": 65.9,
+              "y": 35.3
+            },
+            {
+              "n": 8,
+              "x": 65.9,
+              "y": 76.4
+            },
+            {
+              "n": 9,
+              "x": 24.2,
+              "y": 95.9
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Dados da pessoa.** Nome, idade, sexo, CPF e nome da mãe. Confira se é a pessoa certa."
+            },
+            {
+              "n": 2,
+              "texto": "**Abas.** Folha de rosto, SOAP, Histórico, Vacinação, Cadastro individual, Prontuário familiar e Agendamentos. Para registrar o atendimento, use a aba **SOAP**."
+            },
+            {
+              "n": 3,
+              "texto": "**Escuta inicial.** Mostra se a pessoa já foi escutada no acolhimento. Aqui aparece “Não foi realizada Escuta inicial”."
+            },
+            {
+              "n": 4,
+              "texto": "**Últimos contatos.** Lista os atendimentos mais recentes, do mais novo para o mais antigo. Cada linha tem o tipo (consulta, procedimento, escuta inicial, atividade coletiva), a data e a hora."
+            },
+            {
+              "n": 5,
+              "texto": "**Lupa.** Clique para abrir aquele contato e ler o que foi registrado."
+            },
+            {
+              "n": 6,
+              "texto": "**Lista de problemas/condições.** Mostra os problemas da pessoa, com a situação (a bolinha vermelha “A” quer dizer **Ativo**). É aqui que aparece o problema que você marcou com a chave do [Passo 4](#p4)."
+            },
+            {
+              "n": 7,
+              "texto": "**Vacinação.** O aviso em vermelho diz que existem vacinas atrasadas ou não registradas. Também há os quadros Medições, Rastreamentos, Alergias/Reações adversas, Resultados de exames e Medicamentos."
+            },
+            {
+              "n": 8,
+              "texto": "**Lembretes.** Recados da equipe sobre a pessoa, com a data. No CAPS: o técnico de referência e, resumido, o que foi pactuado no PTS do usuário."
+            },
+            {
+              "n": 9,
+              "texto": "**Antecedentes.** Histórico de saúde da pessoa e da família."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Atenção",
+          "corpo": "Leia os **Lembretes** e a **Lista de problemas** antes de atender. Eles ajudam a não repetir perguntas e a continuar o cuidado de onde a equipe parou."
+        }
+      ]
+    },
+    {
+      "id": "i-abas",
+      "tipo": "passo",
+      "numero": "III",
+      "rotulo": "Antes do Passo 1 · Etapa III",
+      "titulo": "As outras abas: Histórico e Cadastro individual",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Dentro do atendimento individual há uma fileira de abas, logo abaixo do nome da pessoa: **Folha de rosto, SOAP, Histórico, Vacinação, Acompanhamentos, Cadastro individual, Prontuário familiar e Agendamentos**. As duas que mais ajudam o CAPS, além do SOAP, são o **Histórico** e o **Cadastro individual**."
+        },
+        {
+          "tipo": "texto",
+          "corpo": "### Aba Histórico: tudo o que já foi registrado"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/new_historico.webp",
+          "alt": "Aba Histórico de uma pessoa de teste, com o filtro Tipo de registro, a chave Ver somente os meus registros, as opções Exibir e Outros filtros, a caixa Marcar todos da página, o botão Imprimir selecionados e a lista de registros por data.",
+          "legenda": "Figura B1. Aba Histórico.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 23.6,
+              "y": 40.8
+            },
+            {
+              "n": 2,
+              "x": 37.5,
+              "y": 48.3
+            },
+            {
+              "n": 3,
+              "x": 61.3,
+              "y": 49.1
+            },
+            {
+              "n": 4,
+              "x": 84.0,
+              "y": 49.1
+            },
+            {
+              "n": 5,
+              "x": 98.1,
+              "y": 49.1
+            },
+            {
+              "n": 6,
+              "x": 41.2,
+              "y": 64.0
+            },
+            {
+              "n": 7,
+              "x": 97.6,
+              "y": 64.3
+            },
+            {
+              "n": 8,
+              "x": 9.0,
+              "y": 76.0
+            },
+            {
+              "n": 9,
+              "x": 62.5,
+              "y": 78.1
+            },
+            {
+              "n": 10,
+              "x": 97.5,
+              "y": 78.1
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Aba Histórico.** Mostra os registros da pessoa, do mais novo para o mais antigo."
+            },
+            {
+              "n": 2,
+              "texto": "**Tipo de registro.** Escolha o que quer ver, por exemplo só atendimentos."
+            },
+            {
+              "n": 3,
+              "texto": "**Ver somente os meus registros.** Ligue a chave para ver só o que você mesmo registrou."
+            },
+            {
+              "n": 4,
+              "texto": "**Exibir.** Aqui está “Todos os registros”. Troque para ver só uma parte."
+            },
+            {
+              "n": 5,
+              "texto": "**Outros filtros.** Mais filtros, como período."
+            },
+            {
+              "n": 6,
+              "texto": "**Marcar todos da página.** Seleciona todos os registros que aparecem na tela."
+            },
+            {
+              "n": 7,
+              "texto": "**Imprimir selecionados.** Imprime os registros que você marcou. Só fica ativo depois de marcar algum."
+            },
+            {
+              "n": 8,
+              "texto": "**Data.** Dia e ano de cada registro."
+            },
+            {
+              "n": 9,
+              "texto": "**Registro.** Mostra o tipo (aqui, “Escuta inicial”), a hora, o profissional e a ocupação dele."
+            },
+            {
+              "n": 10,
+              "texto": "**Seta.** Abre o registro inteiro."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "Para que serve no CAPS",
+          "corpo": "Antes de atender, olhe o Histórico: quem atendeu a pessoa, quando, e o que foi combinado. Assim você continua o cuidado de onde a equipe parou."
+        },
+        {
+          "tipo": "texto",
+          "corpo": "### Aba Cadastro individual: os dados da pessoa"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/new_cadastro_individual.webp",
+          "alt": "Aba Cadastro individual de uma pessoa de teste, com o botão Atualizar cadastro, a data da última atualização e os Dados pessoais: CPF, NIS, CNS, data de nascimento, sexo, estado civil, raça/cor, nome da mãe e do pai. CPF e CNS estão cobertos.",
+          "legenda": "Figura B2. Aba Cadastro individual. CPF e CNS foram cobertos.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 47.3,
+              "y": 40.8
+            },
+            {
+              "n": 2,
+              "x": 83.1,
+              "y": 39.5
+            },
+            {
+              "n": 3,
+              "x": 95.4,
+              "y": 44.5
+            },
+            {
+              "n": 4,
+              "x": 77.1,
+              "y": 49.6
+            },
+            {
+              "n": 5,
+              "x": 21.7,
+              "y": 53.9
+            },
+            {
+              "n": 6,
+              "x": 18.1,
+              "y": 61.3
+            },
+            {
+              "n": 7,
+              "x": 49.6,
+              "y": 61.3
+            },
+            {
+              "n": 8,
+              "x": 78.3,
+              "y": 61.9
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Aba Cadastro individual.** Mostra o cadastro da pessoa no PEC."
+            },
+            {
+              "n": 2,
+              "texto": "**Atualizar cadastro.** Abre o cadastro para corrigir ou completar os dados."
+            },
+            {
+              "n": 3,
+              "texto": "**Três pontos.** Outras opções do cadastro."
+            },
+            {
+              "n": 4,
+              "texto": "**Última atualização.** A data em que o cadastro foi mexido pela última vez."
+            },
+            {
+              "n": 5,
+              "texto": "**Dados pessoais.** Começa por aqui. Role a tela para ver o resto (endereço, contato e outros blocos)."
+            },
+            {
+              "n": 6,
+              "texto": "**CPF.** Documento da pessoa."
+            },
+            {
+              "n": 7,
+              "texto": "**Nº NIS.** Número do programa social, se a pessoa tiver."
+            },
+            {
+              "n": 8,
+              "texto": "**CNS.** Cartão Nacional de Saúde."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "tipo": "passo",
+      "numero": "1",
+      "rotulo": "Passo 1",
+      "titulo": "Abra o atendimento e confira a pessoa",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "1. Na **Lista de atendimentos**, ache o nome e clique em **Atender**.\n2. Confira o nome e a idade no topo da tela. Se não for a pessoa que está com você, volte para a lista.\n3. Se a tela abrir na **Folha de rosto**, leia o resumo e depois clique na aba **SOAP** para registrar."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/guia_fig1_cabecalho.webp",
+          "alt": "Topo da tela do atendimento individual, com as abas, o menu da esquerda e o começo do bloco Subjetivo. Nome e CPF estão cobertos.",
+          "legenda": "Figura 1. Topo da tela. Nome, CPF e outros dados da pessoa foram cobertos neste guia.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 13.0,
+              "y": 40.0
+            },
+            {
+              "n": 2,
+              "x": 13.8,
+              "y": 46.5
+            },
+            {
+              "n": 3,
+              "x": 25.0,
+              "y": 77.0
+            },
+            {
+              "n": 4,
+              "x": 55.0,
+              "y": 81.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Dados da pessoa.** Nome, idade e CPF. Confira antes de escrever qualquer coisa."
+            },
+            {
+              "n": 2,
+              "texto": "**Aba SOAP.** É aqui que você trabalha. As outras abas são Folha de rosto, Histórico, Vacinação, Cadastro individual, Prontuário familiar e Agendamentos."
+            },
+            {
+              "n": 3,
+              "texto": "**Menu da esquerda.** Atalhos para Alergias/Reações adversas, Lista de problemas/condições, Rastreamentos e Medições."
+            },
+            {
+              "n": 4,
+              "texto": "**Começo do registro.** Aqui começa o bloco **S**. Role a tela para baixo."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Atenção",
+          "corpo": "O PEC salva um rascunho sozinho (aparece no rodapé). Mesmo assim, termine sempre clicando em **Finalizar**, no fim da tela."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "tipo": "passo",
+      "numero": "2",
+      "rotulo": "Passo 2 · parte S",
+      "titulo": "Subjetivo: o que a pessoa conta",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Escreva o que a pessoa contou, com as palavras dela: queixas, o que aconteceu nos últimos dias, o que ela quer e o que dificulta."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/guia_fig2_subjetivo.webp",
+          "alt": "Bloco Subjetivo preenchido, com o texto do relato e o campo Motivo da consulta em branco.",
+          "legenda": "Figura 2. Bloco Subjetivo preenchido.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 55.0,
+              "y": 47.0
+            },
+            {
+              "n": 2,
+              "x": 79.5,
+              "y": 67.0
+            },
+            {
+              "n": 3,
+              "x": 67.5,
+              "y": 89.5
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Caixa de texto.** Escreva o relato aqui. Cabem até 4.000 letras."
+            },
+            {
+              "n": 2,
+              "texto": "**Contador.** Mostra quantas letras você já usou. Neste exemplo, 156 de 4.000."
+            },
+            {
+              "n": 3,
+              "texto": "**Motivo da consulta (CIAP 2).** Escolha na lista o motivo do atendimento. **Não é um campo obrigatório.** Neste exemplo ficou em branco."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "Exemplo escrito",
+          "corpo": "\"Paciente diz que está há 12 dias sem beber. Conta que sente vontade forte de beber no fim da tarde e que dorme mal. Diz que quer continuar o tratamento.\""
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "faca",
+          "titulo": "Faça",
+          "corpo": "- Use frases curtas.\n- Use as palavras da pessoa."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "naofaca",
+          "titulo": "Não faça",
+          "corpo": "- Não coloque aqui a sua conclusão. Ela vai na parte A."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "tipo": "passo",
+      "numero": "3",
+      "rotulo": "Passo 3 · parte O",
+      "titulo": "Objetivo: o que eu observo",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Escreva o que você viu e mediu: aparência, fala, se a pessoa sabe onde está, tremores, sinais físicos."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/guia_fig3_objetivo.webp",
+          "alt": "Bloco Objetivo preenchido, com três caixas que abrem ao clicar, a pergunta sobre vacinação e o botão de exames.",
+          "legenda": "Figura 3. Bloco Objetivo preenchido.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 55.0,
+              "y": 22.8
+            },
+            {
+              "n": 2,
+              "x": 79.5,
+              "y": 29.7
+            },
+            {
+              "n": 3,
+              "x": 94.7,
+              "y": 43.7
+            },
+            {
+              "n": 4,
+              "x": 16.5,
+              "y": 77.7
+            },
+            {
+              "n": 5,
+              "x": 24.0,
+              "y": 89.6
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Caixa de texto.** Escreva o que você observou."
+            },
+            {
+              "n": 2,
+              "texto": "**Contador.** Neste exemplo, 139 de 4.000 letras."
+            },
+            {
+              "n": 3,
+              "texto": "**Caixas que abrem ao clicar.** Sinais vitais e glicemia, peso e exame físico, e alimentação. Abra só se for usar."
+            },
+            {
+              "n": 4,
+              "texto": "**Vacinação em dia?** Marque **Sim** ou **Não**."
+            },
+            {
+              "n": 5,
+              "texto": "**Adicionar resultados de exames.** Clique se a pessoa trouxe exames. O botão ao lado mostra o histórico."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "Exemplo escrito",
+          "corpo": "\"Chegou no horário, bem cuidado, sem cheiro de álcool. Conversa organizada, sabe onde está e que dia é hoje. Parece ansioso. Sem tremores.\""
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "faca",
+          "titulo": "Faça",
+          "corpo": "- Escreva fatos: o que você viu e ouviu."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "naofaca",
+          "titulo": "Não faça",
+          "corpo": "- Não escreva a sua opinião sobre a pessoa. Opinião vai na parte A."
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "tipo": "passo",
+      "numero": "4",
+      "rotulo": "Passo 4 · parte A",
+      "titulo": "Avaliação: o que eu concluo",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Escreva a sua análise do caso e escolha o problema de saúde avaliado. O campo do problema é **obrigatório** (tem asterisco vermelho)."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/guia_fig4_avaliacao.webp",
+          "alt": "Bloco Avaliação preenchido: texto da análise, busca de problemas vazia, CIAP 2 e CID 10 escolhidos, chave Incluir na lista de problemas desligada, botão Adicionar e tabela com um problema na situação Ativo.",
+          "legenda": "Figura 4. Bloco Avaliação preenchido. A chave do número 5 está dentro do contorno amarelo.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 60.0,
+              "y": 23.5
+            },
+            {
+              "n": 2,
+              "x": 47.0,
+              "y": 33.0
+            },
+            {
+              "n": 3,
+              "x": 52.0,
+              "y": 45.5
+            },
+            {
+              "n": 4,
+              "x": 11.0,
+              "y": 52.6
+            },
+            {
+              "n": 5,
+              "x": 35.0,
+              "y": 64.0
+            },
+            {
+              "n": 6,
+              "x": 84.5,
+              "y": 64.0
+            },
+            {
+              "n": 7,
+              "x": 51.5,
+              "y": 76.5
+            },
+            {
+              "n": 8,
+              "x": 67.5,
+              "y": 80.6
+            },
+            {
+              "n": 9,
+              "x": 82.5,
+              "y": 80.6
+            }
+          ],
+          "destaques": [
+            {
+              "x": 2.2,
+              "y": 60.7,
+              "l": 29.0,
+              "a": 6.9
+            }
+          ],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Caixa de texto.** Escreva como a pessoa está, o risco e o vínculo com o serviço."
+            },
+            {
+              "n": 2,
+              "texto": "**Problemas e/ou condições avaliados \\*.** Campo obrigatório."
+            },
+            {
+              "n": 3,
+              "texto": "**Busca nos problemas da pessoa.** Use para escolher um problema que ela já tem na lista. Aqui ficou em branco."
+            },
+            {
+              "n": 4,
+              "texto": "**CIAP 2 e CID 10.** Para um problema novo, procure pelo código. **O médico e o psicólogo inserem o CID 10. Os outros profissionais inserem o CIAP 2.** Neste exemplo: **P16** abuso agudo de álcool (CIAP 2) e um código de transtornos pelo uso de álcool (CID 10)."
+            },
+            {
+              "n": 5,
+              "texto": "**Chave “Incluir na lista de problemas/condições”.** **Ligada:** o problema ou a condição crônica aparece na **Folha de rosto** da pessoa. **Desligada:** o problema fica só neste atendimento. Neste print ela está desligada."
+            },
+            {
+              "n": 6,
+              "texto": "**Adicionar.** Coloca o problema escolhido na tabela de baixo."
+            },
+            {
+              "n": 7,
+              "texto": "**Tabela.** Mostra os problemas já adicionados. Aqui: **P15** abuso crônico de álcool (CIAP 2) e **F10.2** síndrome de dependência pelo uso de álcool (CID 10)."
+            },
+            {
+              "n": 8,
+              "texto": "**Situação na lista.** “Ativo” quer dizer que o problema está em acompanhamento. Podem aparecer também “Latente” e “Resolvido”."
+            },
+            {
+              "n": 9,
+              "texto": "**Três ícones.** Balão: comentário. Lápis: editar. Lixeira: retirar o problema da tabela."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Quem preenche a Avaliação",
+          "corpo": "- **CID 10:** o médico e o psicólogo inserem.\n- **CIAP 2:** os outros profissionais de nível superior inserem o CIAP 2.\n- **Técnico de enfermagem (nível médio):** não tem acesso ao campo Avaliação e não pode inserir problemas e condições."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Como usar a chave",
+          "corpo": "- **Problema ou condição crônica que vai continuar:** ligue a chave antes de clicar em Adicionar. Assim ele aparece na Folha de rosto.\n- **Problema só deste atendimento:** deixe a chave desligada.\n- **Problema que já está na lista:** escolha na busca (número 3). Não precisa cadastrar de novo."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "Exemplo escrito",
+          "corpo": "\"Paciente com dependência de álcool, há poucos dias sem beber. Está indo bem no tratamento e tem vínculo com a equipe. Risco médio de voltar a beber por causa da vontade no fim da tarde. Dorme mal.\""
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "combinar",
+          "titulo": "A combinar com a coordenação",
+          "corpo": "Qual código usar em cada situação comum: álcool, crack, outras drogas, mais de um problema ao mesmo tempo. E quando ligar a chave da Folha de rosto."
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "tipo": "passo",
+      "numero": "5",
+      "rotulo": "Passo 5 · parte P",
+      "titulo": "Plano: o que vamos fazer",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Escreva o que foi combinado com a pessoa. Depois, use as abas para registrar receitas, exames, encaminhamentos e orientações."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/guia_fig5_plano.webp",
+          "alt": "Bloco Plano preenchido, com o texto do combinado, os campos CIAP 2 e SIGTAP e as abas de prescrição, exames, atestados, orientações e encaminhamento.",
+          "legenda": "Figura 5. Bloco Plano preenchido.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 55.0,
+              "y": 30.0
+            },
+            {
+              "n": 2,
+              "x": 67.4,
+              "y": 51.0
+            },
+            {
+              "n": 3,
+              "x": 67.4,
+              "y": 63.6
+            },
+            {
+              "n": 4,
+              "x": 80.0,
+              "y": 66.8
+            },
+            {
+              "n": 5,
+              "x": 30.0,
+              "y": 82.8
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Caixa de texto.** Escreva as orientações, as metas, os encaminhamentos e quando a pessoa volta."
+            },
+            {
+              "n": 2,
+              "texto": "**CIAP 2.** Escolha a intervenção realizada, se houver. Neste exemplo ficou em branco."
+            },
+            {
+              "n": 3,
+              "texto": "**SIGTAP.** **Não preencha este campo.** No CAPS, o procedimento vai só no segundo campo SIGTAP que aparece na tela: **Procedimentos administrativos (SIGTAP)**, na Finalização (Passo 6)."
+            },
+            {
+              "n": 4,
+              "texto": "**Abas.** Cada aba registra uma coisa diferente (veja a lista abaixo)."
+            },
+            {
+              "n": 5,
+              "texto": "**Buscar medicamento.** Digite o nome. Aparece “Nenhuma prescrição realizada” quando não há receita."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "As cinco abas",
+          "corpo": "Prescrição de medicamentosSolicitação de exames/procedimentosAtestadosOrientaçõesEncaminhamento/Compartilhamento de cuidado"
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "Exemplo escrito",
+          "corpo": "\"Continuar o plano de cuidado. Orientado a ligar para um familiar ou vir ao CAPS quando sentir vontade forte de beber. Orientado a participar do grupo. Orientado sobre hábitos para dormir melhor. Encaminhado ao médico do CAPS para avaliar o sono. Retorno em 7 dias.\""
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "tipo": "passo",
+      "numero": "6",
+      "rotulo": "Passo 6",
+      "titulo": "Finalização do atendimento",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "É a última parte da tela. Ela fecha o registro. Confira cada campo antes de finalizar. Campos com **asterisco (\\*)** são obrigatórios."
+        },
+        {
+          "tipo": "texto",
+          "corpo": "### Parte 1: tipo de atendimento e participação"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/guia_fig6a_finalizacao.webp",
+          "alt": "Primeira parte da finalização: tipo de atendimento, participação do cidadão, atendimento compartilhado e procedimento administrativo.",
+          "legenda": "Figura 6. Finalização, parte 1.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 31.0,
+              "y": 18.9
+            },
+            {
+              "n": 2,
+              "x": 33.5,
+              "y": 26.6
+            },
+            {
+              "n": 3,
+              "x": 49.2,
+              "y": 37.0
+            },
+            {
+              "n": 4,
+              "x": 27.0,
+              "y": 47.7
+            },
+            {
+              "n": 5,
+              "x": 67.4,
+              "y": 88.9
+            },
+            {
+              "n": 6,
+              "x": 77.1,
+              "y": 94.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Tipo de atendimento \\*.** Escolha **Consulta no dia** ou **Urgência**."
+            },
+            {
+              "n": 2,
+              "texto": "**Cidadão participou do atendimento.** Marque quando a pessoa participou."
+            },
+            {
+              "n": 3,
+              "texto": "**Forma de participação \\*.** Aparece ao marcar o campo acima. No exemplo: **Presencial**."
+            },
+            {
+              "n": 4,
+              "texto": "**Atendimento compartilhado.** Se outro profissional atendeu junto com você, escolha o nome dele e a forma de participação."
+            },
+            {
+              "n": 5,
+              "texto": "**Procedimentos administrativos (SIGTAP).** **Preenchimento obrigatório no CAPS.** Escolha aqui o procedimento realizado."
+            },
+            {
+              "n": 6,
+              "texto": "**Procedimento já lançado.** No exemplo: “Atendimento individual de paciente em centro de atenção psicossocial” (0301080208). A lixeira retira o procedimento."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Obrigatório: Procedimentos administrativos (SIGTAP)",
+          "corpo": "Todo atendimento do CAPS precisa ter o procedimento em **Procedimentos administrativos (SIGTAP)**. Sem ele, o atendimento não entra na produção do CAPS (BPA ou RAAS). Este é o único campo SIGTAP que o CAPS preenche."
+        },
+        {
+          "tipo": "texto",
+          "corpo": "### Parte 2: conduta e desfecho"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/guia_fig6b_conduta_desfecho.webp",
+          "alt": "Segunda parte da finalização: ficha de notificação, racionalidade em saúde, conduta, desfecho do atendimento e agendar consulta.",
+          "legenda": "Figura 7. Finalização, parte 2.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 77.5,
+              "y": 11.2
+            },
+            {
+              "n": 2,
+              "x": 67.4,
+              "y": 24.0
+            },
+            {
+              "n": 3,
+              "x": 13.2,
+              "y": 31.3
+            },
+            {
+              "n": 4,
+              "x": 76.0,
+              "y": 36.8
+            },
+            {
+              "n": 5,
+              "x": 25.0,
+              "y": 54.7
+            },
+            {
+              "n": 6,
+              "x": 55.0,
+              "y": 62.5
+            },
+            {
+              "n": 7,
+              "x": 55.0,
+              "y": 75.5
+            },
+            {
+              "n": 8,
+              "x": 55.0,
+              "y": 91.5
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Ficha de notificação de caso suspeito.** Só use quando houver caso a notificar. O botão **Imprimir** imprime a ficha."
+            },
+            {
+              "n": 2,
+              "texto": "**Racionalidade em saúde.** Para práticas fora da medicina convencional. Deixe em branco quando não se aplica."
+            },
+            {
+              "n": 3,
+              "texto": "**Conduta \\*.** O que será feito depois deste atendimento. Campo obrigatório."
+            },
+            {
+              "n": 4,
+              "texto": "**Opção marcada.** No exemplo: “Retorno para consulta programada / cuidado continuado”."
+            },
+            {
+              "n": 5,
+              "texto": "**Desfecho do atendimento \\*.** O que acontece com a pessoa na lista. Campo obrigatório."
+            },
+            {
+              "n": 6,
+              "texto": "**Liberar cidadão.** O atendimento acabou. A pessoa sai da lista."
+            },
+            {
+              "n": 7,
+              "texto": "**Manter cidadão na lista de atendimentos.** A pessoa ainda vai ser atendida por outro profissional no mesmo dia."
+            },
+            {
+              "n": 8,
+              "texto": "**Agendar consulta.** Clique para abrir o agendamento do retorno."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "As cinco opções de conduta",
+          "corpo": "Retorno para consulta agendadaRetorno para consulta programada / cuidado continuadoAgendamento para eMultiAgendamento para gruposAlta do episódio"
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "exemplo",
+          "titulo": "Agendar o retorno",
+          "corpo": "O próprio profissional pode agendar. Em caso de extrema necessidade, pode agendar uma consulta com prazo próximo, para não bloquear a agenda do usuário."
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "tipo": "passo",
+      "numero": "7",
+      "rotulo": "Passo 7",
+      "titulo": "Clique em Finalizar",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Só depois de clicar em Finalizar atendimento individual o atendimento fica completo no prontuário."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "conteudo/imagens/guia_fig7_rodape.webp",
+          "alt": "Rodapé da tela com o aviso de rascunho salvo, a caixa Imprimir atendimento ao finalizar e os botões Cancelar e Finalizar atendimento individual.",
+          "legenda": "Figura 8. Rodapé da tela.",
+          "pinos": [
+            {
+              "n": 1,
+              "x": 29.8,
+              "y": 52.0
+            },
+            {
+              "n": 2,
+              "x": 36.2,
+              "y": 15.0
+            },
+            {
+              "n": 3,
+              "x": 66.2,
+              "y": 15.0
+            },
+            {
+              "n": 4,
+              "x": 87.6,
+              "y": 15.0
+            }
+          ],
+          "destaques": [],
+          "itens": [
+            {
+              "n": 1,
+              "texto": "**Rascunho salvo automaticamente.** O PEC guarda o que você escreveu e mostra a hora."
+            },
+            {
+              "n": 2,
+              "texto": "**Imprimir atendimento ao finalizar.** Marque se quiser uma via impressa."
+            },
+            {
+              "n": 3,
+              "texto": "**Cancelar atendimento individual.** Use só se o atendimento não vai ser registrado."
+            },
+            {
+              "n": 4,
+              "texto": "**Finalizar atendimento individual.** Botão azul. Clique quando tudo estiver conferido."
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "naofaca",
+          "titulo": "Não faça",
+          "corpo": "- Não copie o texto de um atendimento anterior.\n- Não escreva o nome de outras pessoas nos campos de texto.\n- Não deixe o atendimento sem finalizar."
+        },
+        {
+          "tipo": "caixa",
+          "estilo": "faca",
+          "titulo": "Faça",
+          "corpo": "- Conte o que aconteceu naquele dia.\n- Releia antes de clicar."
+        }
+      ]
+    },
+    {
+      "id": "conf",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Antes de clicar em Finalizar",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Toque em cada item quando tiver conferido."
+        },
+        {
+          "tipo": "checklist",
+          "itens": [
+            "A pessoa na tela é a pessoa que atendi.",
+            "Escrevi S, O, A e P com frases claras.",
+            "Escolhi o problema avaliado (campo com asterisco).",
+            "Marquei o tipo de atendimento.",
+            "Marquei a conduta e o desfecho.",
+            "Não copiei o texto de outro atendimento."
+          ]
+        },
+        {
+          "tipo": "texto",
+          "corpo": "0 de 6 conferidos"
+        }
+      ]
+    }
+  ]
+}

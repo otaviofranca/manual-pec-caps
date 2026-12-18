@@ -1,0 +1,198 @@
+{
+  "id": "procedimentos",
+  "ordem": 6,
+  "numero": "6",
+  "titulo": "Procedimentos e profissionais habilitados",
+  "subtitulo": "O que o CAPS pode registrar, e quem pode registrar cada procedimento.",
+  "secoes": [
+    {
+      "id": "pr-0",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Como usar esta parte",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Aqui estão os 18 procedimentos que o CAPS AD pode registrar para a produção, e **quem pode registrar cada um**. As ocupações vêm do cadastro do CNES da unidade."
+        },
+        {
+          "tipo": "cartoes",
+          "itens": [
+            {
+              "numero": "1",
+              "titulo": "Ache o procedimento",
+              "texto": "Veja a tabela do seu grupo (BPA-I, BPA-C ou RAAS)."
+            },
+            {
+              "numero": "2",
+              "titulo": "Confira se você pode",
+              "texto": "Olhe a coluna “Quem pode registrar”, ou o quadro de ✓ mais abaixo."
+            },
+            {
+              "numero": "3",
+              "titulo": "Registre no PEC",
+              "texto": "Atendimento individual vai no SOAP. Grupo vai na Atividade coletiva e no SOAP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pr-g0",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "BPA-I (Boletim de Produção Ambulatorial Individualizado)",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Registro de cada pessoa atendida. São 1 procedimento(s)."
+        },
+        {
+          "tipo": "tabela",
+          "html": "<table class=\"proc\"><thead><tr><th>Procedimento</th><th>Quando usar</th><th>Quem pode registrar</th></tr></thead>\n<tbody>\n<tr><td class=\"c1\"><b>Acolhimento inicial por Centro de Atenção Psicossocial</b><span class=\"code\">03.01.08.023-2</span></td><td>Primeira vez que a pessoa chega ao CAPS, sozinha, encaminhada por outro serviço ou em crise. Um registro por usuário novo; depois o acompanhamento passa a ser registrado na RAAS.</td><td>Médico psiquiatra, Médico clínico, Médico residente, Psicólogo, Enfermeiro, Assistente social, Terapeuta ocupacional, Técnico de enfermagem, Artesão</td></tr>\n</tbody></table>"
+        }
+      ]
+    },
+    {
+      "id": "pr-g1",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "BPA-C (Boletim de Produção Ambulatorial Consolidado)",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Registro em conjunto, por quantidade. São 7 procedimento(s)."
+        },
+        {
+          "tipo": "tabela",
+          "html": "<table class=\"proc\"><thead><tr><th>Procedimento</th><th>Quando usar</th><th>Quem pode registrar</th></tr></thead>\n<tbody>\n<tr><td class=\"c1\"><b>Ações de articulação de redes intra e intersetoriais</b><span class=\"code\">03.01.08.025-9</span></td><td>Reuniões e contatos com o Centro de Referência de Assistência Social, o Centro de Referência Especializado de Assistência Social, o Conselho Tutelar, escolas, a Justiça, as unidades básicas de saúde e hospitais; discussão de caso com a rede.</td><td>Médico psiquiatra, Médico clínico, Médico residente, Psicólogo, Enfermeiro, Assistente social, Terapeuta ocupacional, Profissional de educação física, Nutricionista, Artesão</td></tr>\n<tr><td class=\"c1\"><b>Fortalecimento do protagonismo de usuários e familiares de Centro de Atenção Psicossocial e seus familiares</b><span class=\"code\">03.01.08.026-7</span></td><td>Assembleias de usuários e familiares, apoio à participação em conselhos e conferências, rodas sobre direitos, associação de usuários.</td><td>Médico psiquiatra, Médico clínico, Médico residente, Psicólogo, Enfermeiro, Assistente social, Terapeuta ocupacional, Técnico de enfermagem, Profissional de educação física, Artesão</td></tr>\n<tr><td class=\"c1\"><b>Matriciamento de equipes da Atenção Básica</b><span class=\"code\">03.01.08.030-5</span></td><td>Discussão de casos e atendimento conjunto com as unidades básicas de saúde, as equipes de Saúde da Família e as equipes multiprofissionais; construção de projeto terapêutico compartilhado.</td><td>Médico psiquiatra, Médico clínico, Médico residente, Psicólogo, Enfermeiro, Assistente social, Terapeuta ocupacional, Nutricionista</td></tr>\n<tr><td class=\"c1\"><b>Ações de redução de danos</b><span class=\"code\">03.01.08.031-3</span></td><td>Abordagem de rua, busca ativa, entrega de insumos e orientação a pessoas em vulnerabilidade, inclusive quem não quer parar de usar e não é acompanhado no CAPS.</td><td>Médico psiquiatra, Médico clínico, Médico residente, Psicólogo, Enfermeiro, Assistente social, Terapeuta ocupacional, Profissional de educação física, Nutricionista, Artesão</td></tr>\n<tr><td class=\"c1\"><b>Acompanhamento de serviço residencial terapêutico por Centro de Atenção Psicossocial</b><span class=\"code\">03.01.08.032-1</span></td><td>Apoio às equipes das residências terapêuticas que tenham moradores acompanhados pelo CAPS.</td><td>Médico psiquiatra, Médico clínico, Médico residente, Psicólogo, Enfermeiro, Assistente social, Terapeuta ocupacional, Técnico de enfermagem, Artesão</td></tr>\n<tr><td class=\"c1\"><b>Apoio a serviço residencial de caráter transitório por Centro de Atenção Psicossocial</b><span class=\"code\">03.01.08.033-0</span></td><td>Visitas e apoio regulares às Unidades de Acolhimento e a outros serviços residenciais transitórios onde há usuários acompanhados pelo CAPS.</td><td>Médico psiquiatra, Médico clínico, Médico residente, Psicólogo, Enfermeiro, Assistente social, Terapeuta ocupacional, Técnico de enfermagem, Artesão</td></tr>\n<tr><td class=\"c1\"><b>Matriciamento de equipes dos pontos de atenção da urgência e emergência, e dos serviços hospitalares de referência para atenção a pessoas com sofrimento ou transtornos mentais e com necessidades de saúde decorrente do uso de alcool, crack e outras d</b><span class=\"code\">03.01.08.039-9</span></td><td>Discussão de casos e atendimento conjunto com as Unidades de Pronto Atendimento, o Serviço de Atendimento Móvel de Urgência e os leitos de saúde mental em hospital geral.</td><td>Médico psiquiatra, Médico clínico, Médico residente, Psicólogo, Enfermeiro, Assistente social, Terapeuta ocupacional</td></tr>\n</tbody></table>"
+        }
+      ]
+    },
+    {
+      "id": "pr-g2",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "RAAS (Registro das Ações Ambulatoriais de Saúde)",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Registro do acompanhamento dos usuários do CAPS. São 10 procedimento(s)."
+        },
+        {
+          "tipo": "tabela",
+          "html": "<table class=\"proc\"><thead><tr><th>Procedimento</th><th>Quando usar</th><th>Quem pode registrar</th></tr></thead>\n<tbody>\n<tr><td class=\"c1\"><b>Acolhimento diurno</b><span class=\"code\">03.01.08.019-4</span></td><td>O usuário passa o dia no CAPS como parte do plano, afastado de conflito ou risco. Um registro por dia, no máximo 30 no mês</td><td>Médico psiquiatra, Médico clínico, Médico residente, Psicólogo, Enfermeiro, Assistente social, Terapeuta ocupacional, Técnico de enfermagem, Profissional de educação física, Artesão</td></tr>\n<tr><td class=\"c1\"><b>Atendimento individual de paciente em Centro de Atenção Psicossocial</b><span class=\"code\">03.01.08.020-8</span></td><td>Consulta ou atendimento individual de qualquer área a usuário em acompanhamento, incluindo cuidados clínicos e a construção ou revisão do projeto terapêutico singular.</td><td>Médico psiquiatra, Médico clínico, Médico residente, Psicólogo, Enfermeiro, Assistente social, Terapeuta ocupacional, Técnico de enfermagem, Profissional de educação física, Artesão</td></tr>\n<tr><td class=\"c1\"><b>Atendimento em grupo de paciente em Centro de Atenção Psicossocial</b><span class=\"code\">03.01.08.021-6</span><span class=\"tag\">Grupo: identificar os participantes</span></td><td>Grupos terapêuticos, de prevenção de recaída, de convivência e de acolhimento em grupo. Os participantes precisam estar identificados na atividade coletiva no PEC.</td><td>Médico psiquiatra, Médico clínico, Médico residente, Psicólogo, Enfermeiro, Assistente social, Terapeuta ocupacional, Técnico de enfermagem, Profissional de educação física, Artesão</td></tr>\n<tr><td class=\"c1\"><b>Atendimento familiar em Centro de Atenção Psicossocial</b><span class=\"code\">03.01.08.022-4</span></td><td>Atendimento à família do usuário, com ou sem o usuário presente, individual ou em grupo de familiares.</td><td>Médico psiquiatra, Médico clínico, Médico residente, Psicólogo, Enfermeiro, Assistente social, Terapeuta ocupacional, Técnico de enfermagem, Profissional de educação física, Artesão</td></tr>\n<tr><td class=\"c1\"><b>Atendimento domiciliar para pacientes de Centro de Atenção Psicossocial e/ou familiares</b><span class=\"code\">03.01.08.024-0</span></td><td>Visita e atendimento na casa do usuário, para conhecer o contexto, acompanhar quem não consegue ir ao CAPS ou resgatar quem abandonou o tratamento.</td><td>Médico psiquiatra, Médico clínico, Médico residente, Psicólogo, Enfermeiro, Assistente social, Terapeuta ocupacional, Técnico de enfermagem, Artesão</td></tr>\n<tr><td class=\"c1\"><b>Práticas corporais</b><span class=\"code\">03.01.08.027-5</span><span class=\"tag\">Atividade coletiva</span></td><td>Atividade física, alongamento, relaxamento, dança, caminhada</td><td>Médico psiquiatra, Médico clínico, Médico residente, Psicólogo, Enfermeiro, Assistente social, Terapeuta ocupacional, Técnico de enfermagem, Profissional de educação física</td></tr>\n<tr><td class=\"c1\"><b>Práticas expressivas e comunicativas</b><span class=\"code\">03.01.08.028-3</span><span class=\"tag\">Atividade coletiva</span></td><td>Oficinas de arte, música, teatro, escrita, artesanato</td><td>Médico psiquiatra, Médico clínico, Médico residente, Psicólogo, Enfermeiro, Assistente social, Terapeuta ocupacional, Técnico de enfermagem, Profissional de educação física, Artesão</td></tr>\n<tr><td class=\"c1\"><b>Atenção às situações de crise</b><span class=\"code\">03.01.08.029-1</span></td><td>Crise de usuário já acompanhado, no CAPS, em casa ou no território. A crise de quem ainda não é usuário entra como acolhimento inicial</td><td>Médico psiquiatra, Médico clínico, Médico residente, Psicólogo, Enfermeiro, Assistente social, Terapeuta ocupacional, Técnico de enfermagem, Artesão</td></tr>\n<tr><td class=\"c1\"><b>Reabilitação psicossocial</b><span class=\"code\">03.01.08.034-8</span></td><td>Trabalho e renda, moradia, retorno aos estudos, acesso a benefícios e documentos</td><td>Médico psiquiatra, Médico clínico, Médico residente, Psicólogo, Enfermeiro, Assistente social, Terapeuta ocupacional, Profissional de educação física, Nutricionista, Artesão</td></tr>\n<tr><td class=\"c1\"><b>Promoção de contratualidade no território</b><span class=\"code\">03.01.08.035-6</span></td><td>Ir com o usuário ao trabalho, ao banco, a serviços e à comunidade, mediando as relações</td><td>Médico psiquiatra, Médico clínico, Médico residente, Psicólogo, Enfermeiro, Assistente social, Terapeuta ocupacional, Profissional de educação física, Nutricionista, Artesão</td></tr>\n</tbody></table>"
+        }
+      ]
+    },
+    {
+      "id": "pr-m",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Quadro geral: quem pode registrar o quê",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "✓ significa que a ocupação pode registrar. O ponto (·) significa que não pode."
+        },
+        {
+          "tipo": "tabela",
+          "html": "<table class=\"matrix\"><thead><tr><th>Procedimento</th><th class=\"v\"><span>Psiquiatra</span></th><th class=\"v\"><span>Clínico</span></th><th class=\"v\"><span>Residente</span></th><th class=\"v\"><span>Psicólogo</span></th><th class=\"v\"><span>Enfermeiro</span></th><th class=\"v\"><span>Assist. social</span></th><th class=\"v\"><span>Terap. ocup.</span></th><th class=\"v\"><span>Téc. enferm.</span></th><th class=\"v\"><span>Ed. física</span></th><th class=\"v\"><span>Nutricion.</span></th><th class=\"v\"><span>Artesão</span></th></tr></thead>\n<tbody>\n<tr class=\"grp\"><td colspan=\"12\">BPA-I</td></tr>\n<tr><td class=\"c1\">Acolhimento inicial <span class=\"code\">023-2</span></td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"n\">·</td><td class=\"n\">·</td><td class=\"y\">✓</td></tr>\n<tr class=\"grp\"><td colspan=\"12\">BPA-C</td></tr>\n<tr><td class=\"c1\">Articulação de redes <span class=\"code\">025-9</span></td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"n\">·</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td></tr>\n<tr><td class=\"c1\">Protagonismo de usuários e familiares <span class=\"code\">026-7</span></td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"n\">·</td><td class=\"y\">✓</td></tr>\n<tr><td class=\"c1\">Matriciamento da Atenção Básica <span class=\"code\">030-5</span></td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"n\">·</td><td class=\"n\">·</td><td class=\"y\">✓</td><td class=\"n\">·</td></tr>\n<tr><td class=\"c1\">Redução de danos <span class=\"code\">031-3</span></td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"n\">·</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td></tr>\n<tr><td class=\"c1\">Acompanhamento de residência terapêutica <span class=\"code\">032-1</span></td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"n\">·</td><td class=\"n\">·</td><td class=\"y\">✓</td></tr>\n<tr><td class=\"c1\">Apoio a residencial transitório <span class=\"code\">033-0</span></td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"n\">·</td><td class=\"n\">·</td><td class=\"y\">✓</td></tr>\n<tr><td class=\"c1\">Matriciamento de urgência e hospital <span class=\"code\">039-9</span></td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"n\">·</td><td class=\"n\">·</td><td class=\"n\">·</td><td class=\"n\">·</td></tr>\n<tr class=\"grp\"><td colspan=\"12\">RAAS</td></tr>\n<tr><td class=\"c1\">Acolhimento diurno <span class=\"code\">019-4</span></td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"n\">·</td><td class=\"y\">✓</td></tr>\n<tr><td class=\"c1\">Atendimento individual <span class=\"code\">020-8</span></td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"n\">·</td><td class=\"y\">✓</td></tr>\n<tr><td class=\"c1\">Atendimento em grupo <span class=\"code\">021-6</span></td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"n\">·</td><td class=\"y\">✓</td></tr>\n<tr><td class=\"c1\">Atendimento familiar <span class=\"code\">022-4</span></td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"n\">·</td><td class=\"y\">✓</td></tr>\n<tr><td class=\"c1\">Atendimento domiciliar <span class=\"code\">024-0</span></td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"n\">·</td><td class=\"n\">·</td><td class=\"y\">✓</td></tr>\n<tr><td class=\"c1\">Práticas corporais <span class=\"code\">027-5</span></td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"n\">·</td><td class=\"n\">·</td></tr>\n<tr><td class=\"c1\">Práticas expressivas e comunicativas <span class=\"code\">028-3</span></td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"n\">·</td><td class=\"y\">✓</td></tr>\n<tr><td class=\"c1\">Atenção às situações de crise <span class=\"code\">029-1</span></td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"n\">·</td><td class=\"n\">·</td><td class=\"y\">✓</td></tr>\n<tr><td class=\"c1\">Reabilitação psicossocial <span class=\"code\">034-8</span></td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"n\">·</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td></tr>\n<tr><td class=\"c1\">Promoção de contratualidade no território <span class=\"code\">035-6</span></td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"n\">·</td><td class=\"y\">✓</td><td class=\"y\">✓</td><td class=\"y\">✓</td></tr>\n</tbody></table>"
+        }
+      ]
+    },
+    {
+      "id": "pr-n",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Por ocupação: o que você não pode registrar",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "corpo": "Procure a sua ocupação. Se o procedimento não está na lista de “Não pode”, você pode registrar."
+        },
+        {
+          "tipo": "cartoes",
+          "itens": [
+            {
+              "numero": "",
+              "titulo": "Médico psiquiatra",
+              "texto": "Pode registrar 18 dos 18.\n\n**Não pode:**\n\n- Nenhum: pode registrar todos."
+            },
+            {
+              "numero": "",
+              "titulo": "Médico clínico",
+              "texto": "Pode registrar 18 dos 18.\n\n**Não pode:**\n\n- Nenhum: pode registrar todos."
+            },
+            {
+              "numero": "",
+              "titulo": "Médico residente",
+              "texto": "Pode registrar 18 dos 18.\n\n**Não pode:**\n\n- Nenhum: pode registrar todos."
+            },
+            {
+              "numero": "",
+              "titulo": "Psicólogo",
+              "texto": "Pode registrar 18 dos 18.\n\n**Não pode:**\n\n- Nenhum: pode registrar todos."
+            },
+            {
+              "numero": "",
+              "titulo": "Enfermeiro",
+              "texto": "Pode registrar 18 dos 18.\n\n**Não pode:**\n\n- Nenhum: pode registrar todos."
+            },
+            {
+              "numero": "",
+              "titulo": "Assistente social",
+              "texto": "Pode registrar 18 dos 18.\n\n**Não pode:**\n\n- Nenhum: pode registrar todos."
+            },
+            {
+              "numero": "",
+              "titulo": "Terapeuta ocupacional",
+              "texto": "Pode registrar 18 dos 18.\n\n**Não pode:**\n\n- Nenhum: pode registrar todos."
+            },
+            {
+              "numero": "",
+              "titulo": "Técnico de enfermagem",
+              "texto": "Pode registrar 12 dos 18.\n\n**Não pode:**\n\n- Articulação de redes\n- Matriciamento da Atenção Básica\n- Redução de danos\n- Matriciamento de urgência e hospital\n- Reabilitação psicossocial\n- Promoção de contratualidade no território"
+            },
+            {
+              "numero": "",
+              "titulo": "Profissional de educação física",
+              "texto": "Pode registrar 11 dos 18.\n\n**Não pode:**\n\n- Acolhimento inicial\n- Matriciamento da Atenção Básica\n- Acompanhamento de residência terapêutica\n- Apoio a residencial transitório\n- Matriciamento de urgência e hospital\n- Atendimento domiciliar\n- Atenção às situações de crise"
+            },
+            {
+              "numero": "",
+              "titulo": "Nutricionista",
+              "texto": "Pode registrar 5 dos 18.\n\n**Não pode:**\n\n- Acolhimento inicial\n- Protagonismo de usuários e familiares\n- Acompanhamento de residência terapêutica\n- Apoio a residencial transitório\n- Matriciamento de urgência e hospital\n- Acolhimento diurno\n- Atendimento individual\n- Atendimento em grupo\n- Atendimento familiar\n- Atendimento domiciliar\n- Práticas corporais\n- Práticas expressivas e comunicativas\n- Atenção às situações de crise"
+            },
+            {
+              "numero": "",
+              "titulo": "Artesão",
+              "texto": "Pode registrar 15 dos 18.\n\n**Não pode:**\n\n- Matriciamento da Atenção Básica\n- Matriciamento de urgência e hospital\n- Práticas corporais"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pr-c",
+      "tipo": "bloco",
+      "numero": "",
+      "rotulo": "",
+      "titulo": "Atividade coletiva: só duas práticas",
+      "blocos": [
+        {
+          "tipo": "caixa",
+          "estilo": "atencao",
+          "titulo": "Lembre",
+          "corpo": "Na Atividade coletiva só estão liberadas **Práticas corporais (03.01.08.027-5)** e **Práticas expressivas e comunicativas (03.01.08.028-3)**. Elas só aparecem em “Código do SIGTAP” depois que você escolhe **Outro procedimento coletivo** em “Práticas em saúde”. O **Artesão** pode registrar as expressivas, mas **não** as corporais. O **Nutricionista** não registra nenhuma das duas."
+        }
+      ]
+    }
+  ]
+}
